@@ -1,0 +1,3909 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AAWP\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: gpt-po v1.1.2\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-11-15T08:17:23+00:00\n"
+"PO-Revision-Date: 2024-11-15T08:17:23+00:00\n"
+"Language: it_IT\n"
+"X-Generator: Localazy (https://localazy.com)\n"
+"Plural-Forms: nplurals=2; plural=(n==1) ? 0 : 1;\n"
+
+#: src/ActivityLogs/ListTable.php:316
+msgid "\tLicensing"
+msgstr "Licenze"
+
+#: includes/product-helper-functions.php:552
+msgid "%d pages"
+msgstr "%d pagine"
+
+#: includes/product-helper-functions.php:507
+msgid "%s (Publication Date)"
+msgstr "%s (Data di Pubblicazione)"
+
+#: includes/product-helper-functions.php:510
+msgid "%s (Publisher)"
+msgstr "Editore: %s"
+
+#: includes/functions.php:1079
+msgid "%s products and %s lists removed from the database."
+msgstr "%s prodotti e %s elenchi rimossi dal database."
+
+#: src/Admin/ComparisonTable/functions.php:286
+msgid "----- Elements -----"
+msgstr "----- Elementi -----"
+
+#: src/Admin/ComparisonTable/functions.php:278
+msgid "----- Product Data -----"
+msgstr "----- Dati del Prodotto -----"
+
+#: src/Elementor/Widget.php:120
+#: assets/block/dist/index.js:1
+msgid "-- Select An Option --"
+msgstr "-- Selezionare Un'Opzione --"
+
+#: src/ClickTracking/Init.php:662
+msgid "-- Select a tracking id --"
+msgstr "-- Seleziona un ID di tracciamento --"
+
+#: src/Admin/Settings/General.php:228
+msgid "12 Hours"
+msgstr "12 Ore"
+
+#: src/Admin/Settings/General.php:229
+msgid "1 Day"
+msgstr "1 Giorno"
+
+#: src/Admin/Settings/General.php:231
+msgid "1 Week"
+msgstr "1 Settimana"
+
+#: src/Admin/Settings/General.php:230
+msgid "3 Days"
+msgstr "3 Giorni"
+
+#: src/ShortenLinks/Settings.php:67
+msgid "<b>Attention:</b> <i>With shortened links, the geotargeting function can currently not be used.</i>"
+msgstr "<b>Attenzione:</b> <i>Con i link abbreviati, la funzione di geotargeting non può al momento essere utilizzata.</i>"
+
+#: includes/functions/class.extended.php:314
+msgid ""
+"<strong>Extra benefit:</strong> The Amazon prime logo can be linked to the \"Amazon Prime 30-day free trial\" "
+"landingpage and you receive an extra commission for Amazon Prime referrals."
+msgstr ""
+"<strong>Extra benefit:</strong> Il logo di Amazon Prime sarà linkato alla pagina \"Amazon Prime Prova Gratis per 30 "
+"giorni\" e potresti ricevere una commissione extra."
+
+#: includes/functions/components/affiliate-links-extended.php:54
+msgid ""
+"<strong>Note:</strong> By enabling this option please be aware that your visitors will <u>not be redirected to the "
+"product page</u>. Instead they will be forwarded to a new page on Amazon in order to confirm the add to cart action. "
+"Afterwards the 90-days-cookie will be set."
+msgstr ""
+"<strong>Nota:</strong> Abilitando questa opzione sappi che i tuoi visitatori <u>non saranno rediretti alla pagina di "
+"prodotto</u>. Al contrario, verranno rimandati a una nuova pagina su Amazon per confermare l'azione di aggiunta a "
+"carrello. A seguito dell'azione, verranno impostati i cookies con durata di 90 giorni."
+
+#: src/Admin/Settings/General.php:412
+#: src/Admin/Settings/General.php:465
+msgid "<strong>Note:</strong> The placeholder %last_update% can be used here."
+msgstr "<strong>Nota:</strong> La voce %last_update% può essere usata qui."
+
+#: src/Admin/Settings/Output.php:330
+msgid "<strong>Note:</strong> This option might not be valid for all templates."
+msgstr "<strong>Nota:</strong> Questa opzione potrebbe non essere valida per tutti i temi."
+
+#: C:/laragon/www/dev/wp-content/plugins/aawp/aawp.php
+#: src/Admin/ClassicEditor.php:235
+#: src/Admin/Menu.php:84
+#: src/Admin/Menu.php:85
+#: src/Admin/MetaBox.php:46
+#: src/Admin/SiteHealth.php:199
+#: src/Admin/SiteHealth.php:235
+#: src/Admin/SiteHealth.php:271
+#: src/Admin/SiteHealth.php:301
+#: src/Elementor/Widget.php:39
+#. Plugin Name of the plugin
+#. Author of the plugin
+msgid "AAWP"
+msgstr "AAWP"
+
+#: src/ClickTracking/Init.php:55
+msgid "AAWP - Clicks"
+msgstr "AAWP - Clic"
+
+#: src/Admin/ProductsTable/Init.php:36
+msgid "AAWP - Products"
+msgstr "AAWP - Prodotti"
+
+#: src/Admin/Settings.php:57
+msgid "AAWP - Settings"
+msgstr "AAWP - Impostazioni"
+
+#: src/Admin/ComparisonTable/Table.php:115
+msgid "AAWP - Tables"
+msgstr "AAWP - Tabelle"
+
+#: src/Admin/Tools.php:51
+msgid "AAWP - Tools"
+msgstr "AAWP - Strumenti"
+
+#: src/Admin/Welcome.php:54
+msgid "AAWP - Welcome"
+msgstr "AAWP - Benvenuti"
+
+#: src/ActivityLogs/ListTable.php:320
+#: src/Admin/Infoboxes.php:67
+#: src/Admin/Settings/AAWP_API.php:45
+#: src/Admin/Settings/AAWP_API.php:131
+#: src/Admin/Settings/AAWP_API.php:168
+#: src/Admin/Settings/AAWP_API.php:180
+msgid "AAWP API"
+msgstr "API AAWP"
+
+#: includes/functions/deprecated/class.widget.php:18
+msgid "AAWP (Old Widget)"
+msgstr "AAWP (Versione Obsoleta)"
+
+#: includes/functions/class.extended.php:331
+msgid ""
+"AAWP can track clicks on affiliate links coming through the plugin by creating events via your favorite tracking tool. "
+"Currently supported:"
+msgstr ""
+"AAWP può tracciare i click sui link affiliati tramite il plugin creando eventi sul tuo software di tracciamento "
+"preferito. Attualmente supporta:"
+
+#: src/Admin/Tools/ScheduledActions.php:68
+#. translators: %s - Action Scheduler website URL.
+msgid ""
+"AAWP is using the <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">Action Scheduler</a> library, which "
+"allows it to queue and process bigger tasks in the background without making your site slower for your visitors. Below "
+"you can see the list of all tasks and their status. This table can be very useful when debugging certain issues."
+msgstr ""
+"AAWP utilizza la libreria <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">Action Scheduler</a>, che "
+"consente di mettere in coda ed elaborare attività più grandi in background senza rallentare il sito per i visitatori. "
+"Di seguito puoi vedere l'elenco di tutte le attività e il loro stato. Questa tabella può essere molto utile per il "
+"debug di determinati problemi."
+
+#: src/Admin/Settings/API.php:84
+msgid "API Key"
+msgstr "Chiave API"
+
+#: src/Admin/Settings/API.php:278
+msgid "API Key Validator"
+msgstr "Validatore di Chiavi API"
+
+#: src/Admin/Settings/API.php:93
+msgid "API Secret"
+msgstr "Segreto API"
+
+#: includes/admin/hooks.php:71
+msgid ""
+"API access keys created using the old \"Amazon AWS Console\" are no longer functional. If you haven't created a new API "
+"key yet, you can do so directly from your Amazon Associates account (<a href=\"%s\" target=\"_blank\">see "
+"instructions</a>)."
+msgstr ""
+"Le chiavi di accesso API create utilizzando la vecchia «Console Amazon AWS» non sono più funzionali. Se non hai ancora "
+"creato una nuova chiave API, puoi farlo direttamente dal tuo account Amazon Associates (<a href=\"%s\" "
+"target=\"_blank\">vedi istruzioni</a>)."
+
+#: src/Admin/Settings/API.php:191
+msgid "API key is missing."
+msgstr "API Key mancante"
+
+#: src/Admin/Settings/API.php:195
+msgid "API secret is missing."
+msgstr "Chiave APOI mancante."
+
+#: includes/admin/product-edit.php:104
+#: src/Admin/AdvancedAds/Ad.php:137
+#: src/Admin/ClassicEditor.php:259
+#: src/Admin/ProductsTable/ListTable.php:215
+#: src/ClickTracking/ListTable.php:403
+msgid "ASIN"
+msgstr "ASIN"
+
+#: includes/functions/widgets/class.widget-box.php:98
+msgid "ASIN/ISBN:"
+msgstr "ASIN/ISBN:"
+
+#: src/Admin/Tools/ScheduledActions.php:83
+msgid ""
+"Action Scheduler library is also used by other plugins, like WooCommerce, so you might see tasks that are not related "
+"to our plugin in the table below."
+msgstr ""
+"La libreria Action Scheduler è utilizzata anche da altri plugin, come WooCommerce, quindi potresti vedere attività che "
+"non sono correlate al nostro plugin nella tabella sottostante."
+
+#: includes/admin/list-overview.php:39
+#: includes/admin/product-overview.php:36
+msgid "Actions"
+msgstr "Azioni"
+
+#: includes/admin/functions.php:23
+#: src/Admin/ProductsTable/ListTable.php:318
+msgid "Active"
+msgstr "Attivo"
+
+#: src/ActivityLogs/ListTable.php:443
+msgid "Activity Logging is currently disabled. Please enable logging to start saving logs in the database."
+msgstr ""
+"La registrazione delle attività è attualmente disattivata. Abilita la registrazione per iniziare a salvare i registri "
+"nel database."
+
+#: src/Admin/AdvancedAds/Ad.php:29
+msgid "Add Amazon Products with AAWP."
+msgstr "Aggiungi Prodotti Amazon con AAWP."
+
+#: src/Admin/ComparisonTable/Table.php:62
+msgid "Add New"
+msgstr "Aggiungi Nuova"
+
+#: src/Admin/ComparisonTable/Table.php:61
+msgid "Add New Table"
+msgstr "Aggiungi Nuova Tabella"
+
+#: src/Admin/ComparisonTable/Table.php:631
+msgid "Add new products"
+msgstr "Aggiungi nuovi prodotti"
+
+#: src/Admin/ComparisonTable/Table.php:389
+msgid "Add new row"
+msgstr "Aggiungi nuova riga"
+
+#: src/Admin/ComparisonTable/Table.php:635
+msgid "Add product by ASIN"
+msgstr "Aggiungi prodotto per ASIN"
+
+#: includes/functions/components/affiliate-links-extended.php:48
+msgid "Add to Cart Links (90-days-cookie)"
+msgstr "Link Aggiungi a Carrello (cookie con durata 90 giorni)"
+
+#: src/Admin/Settings/Output.php:192
+msgid "Adding"
+msgstr "Aggiungendo"
+
+#: includes/admin/functions.php:102
+msgid "Additionally the notice will be highlighted for <strong>admins only</strong>."
+msgstr "Inoltre, l'avviso sarà evidenziato <strong>solo per gli amministratori</strong>."
+
+#: src/Admin/Settings/Output.php:468
+msgid "Advertised price"
+msgstr "Prezzo pubblicizzato"
+
+#: src/Admin/ProductsTable/ListTable.php:310
+msgid "All"
+msgstr "Tutti"
+
+#: src/ClickTracking/Settings.php:232
+msgid "All Clicks Cleared."
+msgstr "Tutti i Clic sono stati Cancellati."
+
+#: src/Admin/ComparisonTable/Table.php:60
+msgid "All Tables"
+msgstr "Tutte le Tabelle"
+
+#: includes/functions/widgets/class.widget-bestseller.php:138
+#: includes/functions/widgets/class.widget-box.php:129
+#: includes/functions/widgets/class.widget-new-releases.php:140
+msgid "All available shortcode adjustments"
+msgstr "Tutti i formati disponibili per gli shortcode"
+
+#: src/ActivityLogs/ListTable.php:348
+msgid "All components"
+msgstr "Tutti i componenti"
+
+#: src/ClickTracking/ListTable.php:535
+msgid "All time"
+msgstr "Tutti i tempi"
+
+#: src/Admin/Settings/Output.php:566
+#: assets/block/dist/index.js:1
+msgid "Amazon"
+msgstr "Amazon"
+
+#: src/Admin/Settings/Output.php:582
+msgid "Amazon: Black"
+msgstr "Amazon: Nero"
+
+#: src/Admin/Settings/Output.php:583
+msgid "Amazon: White"
+msgstr "Amazon: Bianco"
+
+#: src/ActivityLogs/ListTable.php:324
+#: src/Admin/Settings/API.php:25
+msgid "Amazon API"
+msgstr "Amazon API"
+
+#: src/Admin/Settings/API.php:240
+msgid "Amazon API Connected. %s"
+msgstr "API Amazon Connessa. %s"
+
+#: src/Admin/Settings/API.php:137
+#: src/Admin/Settings/API.php:247
+msgid "Amazon API Disconnected. %s"
+msgstr "API Amazon Disconnessa. %s"
+
+#: src/Admin/Settings/API.php:285
+msgid "Amazon API v5 Migration"
+msgstr "Amazon API"
+
+#: src/Admin/Settings/API.php:283
+msgid "Amazon API “not connected” – Frequent causes"
+msgstr "API Amazon «non connessa» – Cause frequenti"
+
+#: src/Admin/Settings/API.php:273
+msgid "Amazon Associates"
+msgstr "Affiliati Amazon"
+
+#: includes/functions/widgets/class.widget-bestseller.php:25
+msgid "Amazon Bestseller List"
+msgstr "Lista dei più venduti su Amazon"
+
+#: src/Admin/ClassicEditor.php:272
+#: src/Elementor/Widget.php:222
+#: assets/block/dist/index.js:1
+msgid "Amazon Button"
+msgstr "Pulsante Amazon"
+
+#: includes/functions/class.link.php:114
+msgid "Amazon Icon"
+msgstr "Icona Amazon"
+
+#: includes/product-helper-functions.php:351
+msgid "Amazon Kindle Edition"
+msgstr "Edizione Amazon Kindle"
+
+#: includes/admin/list-edit.php:30
+msgid "Amazon List"
+msgstr "Elenco Amazon"
+
+#: includes/functions/class.link.php:115
+#: assets/block/dist/index.js:1
+msgid "Amazon Logo"
+msgstr "Logo Amazon"
+
+#: includes/functions/widgets/class.widget-new-releases.php:25
+msgid "Amazon New Releases List"
+msgstr "Elenco delle nuove uscite su Amazon"
+
+#: includes/functions/class.extended.php:599
+msgid "Amazon Prime"
+msgstr "Amazon Prime"
+
+#: includes/product-helper-functions.php:332
+msgid "Amazon Prime Video (Video on Demand)"
+msgstr "Amazon Prime Video (video su Richiesta)"
+
+#: includes/admin/product-edit.php:31
+msgid "Amazon Product"
+msgstr "Prodotto Amazon"
+
+#: src/Admin/Settings/API.php:262
+#: src/Admin/Settings/API.php:275
+msgid "Amazon Product Advertising API"
+msgstr "API per Amazon Product Advertising"
+
+#: src/Admin/Settings/General.php:427
+msgid "Amazon Product Advertising API License Agreement"
+msgstr "Amazon Product Advertising API Accordo di Licenza"
+
+#: includes/functions/widgets/class.widget-box.php:25
+msgid "Amazon Single/Multiple Boxes"
+msgstr "Box Amazon Singoli/Multipli"
+
+#: src/Admin/Settings/General.php:437
+msgid "Amazon advised to include a disclaimer adjacent to the pricing or availability information."
+msgstr "Amazon suggerisce di includere un disclaimer di fianco alle informazioni relative al prezzo e alla disponibilità."
+
+#: includes/admin/list-edit.php:90
+msgid "Amount of items"
+msgstr "Quantità di elementi"
+
+#: includes/functions/deprecated/class.widget.php:107
+#: includes/functions/widgets/class.widget-bestseller.php:108
+#: includes/functions/widgets/class.widget-new-releases.php:108
+msgid "Amount of items:"
+msgstr "Numero di elementi:"
+
+#: src/Admin/Settings/Output.php:198
+msgid "Apply adding on image link titles"
+msgstr "Applica l'aggiunta sui titoli dei link immagine"
+
+#: includes/admin/product-edit.php:200
+msgid "Attributes"
+msgstr "Attributi"
+
+#: includes/product-helper-functions.php:360
+msgid "Audible Audiobook"
+msgstr "Audiolibro Audible"
+
+#: includes/product-helper-functions.php:494
+msgid "Audience Rating: "
+msgstr "Valutazione del Pubblico:"
+
+#: includes/product-helper-functions.php:369
+msgid "Audio CD – Audiobook"
+msgstr "CD audio — Audiolibro"
+
+#: includes/functions.php:119
+msgid "Australia"
+msgstr "Australia"
+
+#: src/Admin/ComparisonTable/Settings.php:135
+msgid "Background color"
+msgstr "Colore di sfondo"
+
+#: src/Admin/Flyout.php:101
+#: src/Admin/Welcome.php:204
+msgid "Beginners Guide"
+msgstr "Guida per i Principianti"
+
+#: includes/functions.php:120
+msgid "Belgium"
+msgstr "Belgio"
+
+#: src/Admin/Welcome.php:99
+msgid "Best WordPress Plugin for Amazon Affiliates"
+msgstr "Il Miglior Plugin WordPress per gli Affiliati Amazon"
+
+#: includes/admin/functions.php:53
+#: includes/functions/class.bestseller.php:22
+#: includes/functions/class.bestseller.php:73
+#: includes/functions/class.bestseller.php:343
+msgid "Bestseller"
+msgstr "Più Venduti"
+
+#: src/Admin/Welcome.php:169
+#: assets/block/dist/index.js:1
+msgid "Bestseller Lists"
+msgstr "Elenchi di Bestseller"
+
+#: includes/functions/class.bestseller.php:324
+msgid "Bestseller No."
+msgstr "Più venduti - Posizione n."
+
+#: includes/functions/class.bestseller.php:355
+msgid "Bestseller No. %NUMBER%"
+msgstr "Bestseller n. %NUMBER%"
+
+#: src/ShortenLinks/Settings.php:77
+msgid "Bitly Access Token"
+msgstr "Token di Accesso Bitly"
+
+#: includes/functions/class.extended.php:104
+msgid "Blue"
+msgstr "Blu"
+
+#: includes/functions/class.box.php:21
+msgid "Boxes"
+msgstr "Box"
+
+#: includes/functions.php:121
+msgid "Brazil"
+msgstr "Brasile"
+
+#: includes/functions/widgets/class.widget-bestseller.php:137
+#: includes/functions/widgets/class.widget-new-releases.php:139
+msgid "Browse Nodes"
+msgstr "Sfoglia i Nodi"
+
+#: includes/admin/list-overview.php:60
+msgid "Browse Nodes disabled"
+msgstr "Sfogliare i Nodi disabilitato"
+
+#: includes/admin/list-edit.php:84
+msgid "Browse node id or keyword(s)"
+msgstr "Sfoglia l'ID del nodo o la/e parola/e chiave"
+
+#: src/ClickTracking/ListTable.php:411
+msgid "Browser"
+msgstr "Browser"
+
+#: src/Admin/Settings/Output.php:121
+#: assets/block/dist/index.js:1
+msgid "Button"
+msgstr "Pulsante"
+
+#: src/Admin/ComparisonTable/functions.php:285
+msgid "Buy Now Button"
+msgstr "Pulsante Acquista Ora"
+
+#: includes/class.aawp-functions.php:809
+#: includes/class.template-functions.php:1251
+#: src/Admin/Settings/Output.php:542
+msgid "Buy on Amazon"
+msgstr "Acquista su Amazon"
+
+#: src/Admin/ComparisonTable/Table.php:270
+msgid ""
+"By editing the following customizations, you are going to overwrite the <a href=\"%s\">global settings</a> for this "
+"table only."
+msgstr ""
+"Modificando le seguenti personalizzazioni, sovrascriverai le <a href=\"%s\">impostazioni globali</a> solo per questa "
+"tabella."
+
+#: src/Admin/Settings/Output.php:620
+msgid ""
+"By enabling this option, AAWP assets will be loaded site-wide. Only check if your site is having styling or "
+"compatibility issues."
+msgstr ""
+"Abilitando questa opzione, le risorse AAWP verranno caricate a livello di sito. Controlla solo se il tuo sito presenta "
+"problemi di stile o compatibilità."
+
+#: src/Admin/Settings/Output.php:140
+msgid "CSS/JS Assets"
+msgstr "Risorse CSS/JS"
+
+#: src/Admin/Settings/General.php:94
+msgid "Cache"
+msgstr "Cache"
+
+#: src/Admin/Settings/General.php:239
+msgid "Cache duration"
+msgstr "Durata della cache"
+
+#: src/Admin/Tools.php:241
+msgid "Cache will be updated in the background. This might take some minutes."
+msgstr "La cache verrà aggiornata in background. Questo potrebbe richiedere qualche minuto."
+
+#: includes/functions.php:118
+msgid "Canada"
+msgstr "Canada"
+
+#: includes/scripts.php:40
+#: src/Admin/ClassicEditor.php:300
+msgid "Cancel"
+msgstr "Annulla"
+
+#: includes/functions.php:187
+#: assets/block/dist/index.js:1
+msgid "Cart"
+msgstr "Carrello"
+
+#: src/Admin/Settings/Output.php:584
+msgid "Cart: Black"
+msgstr "Carrello: Nero"
+
+#: src/Admin/Settings/Output.php:585
+msgid "Cart: White"
+msgstr "Carrello: Bianco"
+
+#: includes/functions/class.link.php:116
+msgid "Cart icon"
+msgstr "Icona carrello"
+
+#: src/Admin/Settings/Output.php:187
+#: src/Admin/Settings/Output.php:310
+#: src/Admin/Settings/Output.php:361
+msgid "Characters"
+msgstr "Caratteri"
+
+#: src/ClickTracking/Init.php:720
+#. translators: %d - Number of days.
+msgid "Chart"
+msgstr "Grafico"
+
+#: src/ClickTracking/Init.php:523
+msgid "Chart Type"
+msgstr "Tipo di Grafico"
+
+#: src/Plugin.php:107
+#: src/Plugin.php:119
+msgid "Cheatin&#8217; huh?"
+msgstr "Barare, eh?"
+
+#: src/Admin/Settings/General.php:253
+msgid "Check in order to <u>disable</u> the built in database garbage collection"
+msgstr "Spunta per abilitare la funzionalità integrata di Smart Caching"
+
+#: includes/functions/components/geotargeting.php:48
+msgid "Check in order to active geotargeting functionality"
+msgstr "Spunta per attivare la funzione di geolocalizzazione."
+
+#: src/Admin/Settings/Output.php:226
+msgid "Check in order to deliver images via a privacy proxy"
+msgstr "Seleziona per fornire immagini tramite un proxy per la privacy"
+
+#: src/Admin/Settings/General.php:291
+msgid "Check in order to download images and host them locally instead of using Amazon servers"
+msgstr "Spunta per scaricare le immagini e ospitarle localmente invece di utilizzare i server Amazon"
+
+#: src/Admin/Settings/General.php:362
+msgid "Check in order to execute shortcodes within term/category/archive descriptions"
+msgstr "Spunta per eseguire gli shortcode all'interno delle descrizioni di termini/categorie/archivi"
+
+#: src/Admin/Settings/General.php:358
+msgid "Check in order to execute shortcodes within text widgets"
+msgstr "Spunta per eseguire gli shortcode all'interno dei widget di testo"
+
+#: src/Admin/Settings/Output.php:327
+msgid "Check in order to show descriptions on mobile devices too"
+msgstr "Spunta per mostrare le descrizioni anche sui dispositivi mobile"
+
+#: src/Admin/Settings/General.php:450
+msgid "Check in order to show disclaimer after widgets in any case"
+msgstr "Spunta per mostrare il disclaimer dopo i widget in ogni caso"
+
+#: src/Admin/Settings/Output.php:501
+msgid "Check in order to show old price"
+msgstr "Spunta per mostrare il vecchio prezzo"
+
+#: src/Admin/Settings/Output.php:505
+msgid "Check in order to show price reduction"
+msgstr "Spunta per mostrare la riduzione del prezzo"
+
+#: includes/functions/components/affiliate-links-extended.php:51
+msgid "Check in order to use \"add to cart\" links instead of the default links"
+msgstr "Spunta per usare i link \"Aggiungi a carrello\" a posto dei links standard"
+
+#: src/Admin/Settings/General.php:478
+msgid "Check only in case shortcodes produce unneeded spacing, line-breaks or empty paragraphs."
+msgstr "Spunta solo nel caso in cui gli shortcodes producano spazi non necessari, interruzioni di riga o paragrafi vuoti."
+
+#: src/ClickTracking/Settings.php:44
+msgid "Check the user roles that should be excluded from tracking."
+msgstr "Controlla i ruoli utente che devono essere esclusi dal tracciamento."
+
+#: src/ClickTracking/Settings.php:34
+msgid "Check to enable tracking Amazon affiliate links clicks."
+msgstr "Seleziona per abilitare il tracciamento dei clic sui link di affiliazione di Amazon."
+
+#: src/ClickTracking/Settings.php:53
+msgid "Check to enable tracking the location of the visitor."
+msgstr "Seleziona per abilitare il tracciamento della posizione del visitatore."
+
+#: src/Admin/Settings/AAWP_API.php:234
+msgid "Check to retrieve products from the AAWP API instead of the Amazon API."
+msgstr "Verifica di recuperare i prodotti dall'API AAWP anziché dall'API Amazon."
+
+#: src/Admin/Settings/General.php:493
+msgid "Check to share anonymous telemetry data about plugin usage."
+msgstr "Seleziona questa opzione per condividere dati di telemetria anonimi sull'utilizzo del plugin."
+
+#: includes/functions/class.extended.php:314
+msgid "Check your <a href=\"%s\">Amazon associates page</a> for more information."
+msgstr "Controlla la tua pagina <a href=\"%s\">Affiliato Amazon</a> per maggiori informazioni."
+
+#: includes/functions.php:122
+msgid "China"
+msgstr "Cina"
+
+#: src/Admin/ClassicEditor.php:263
+#: src/Elementor/Widget.php:228
+msgid "Choose the field value"
+msgstr "Scegli il valore del campo"
+
+#: src/Admin/Welcome.php:134
+msgid "Choose the products you want to display on your website and place them anywhere you like!"
+msgstr "Scegli i prodotti che desideri visualizzare sul tuo sito Web e posizionali dove preferisci!"
+
+#: src/Admin/ClassicEditor.php:282
+#: src/Elementor/Widget.php:259
+msgid "Choose your comparison table"
+msgstr "Scegli la tua tabella di confronto"
+
+#: src/ClickTracking/ListTable.php:49
+msgid "Click"
+msgstr "Clic"
+
+#: src/ClickTracking/Init.php:483
+msgid "Click Tracking Disabled."
+msgstr "Tracciamento dei Clic Disattivato."
+
+#: includes/functions/class.extended.php:330
+msgid "Click Tracking (Deprecated)"
+msgstr "Tracciamento dei Clic (Deprecato)"
+
+#: includes/functions/class.extended.php:341
+msgid "Click Tracking (New)"
+msgstr "Tracciamento dei Clic (Nuovo)"
+
+#: src/ClickTracking/ListTable.php:604
+msgid "Click Tracking is currently disabled."
+msgstr "Il Tracciamento dei Clic è attualmente disattivato."
+
+#: src/Admin/ComparisonTable/Table.php:444
+msgid "Click in order to start product search"
+msgstr "Fare clic per avviare la ricerca del prodotto"
+
+#: src/Admin/ProductsTable/ListTable.php:222
+#: src/ClickTracking/Init.php:56
+#: src/ClickTracking/Init.php:97
+#: src/ClickTracking/Init.php:117
+#: src/ClickTracking/Init.php:208
+#: src/ClickTracking/ListTable.php:48
+msgid "Clicks"
+msgstr "Clic"
+
+#: includes/admin/modals.php:41
+#: src/Admin/ClassicEditor.php:236
+msgid "Close"
+msgstr "Chiudere"
+
+#: src/Admin/Welcome.php:176
+#: assets/block/dist/index.js:1
+msgid "Compare multiple products with each other by creating a comparison table with our handy table builder."
+msgstr "Confronta più prodotti tra loro creando una tabella di confronto con il nostro pratico generatore di tabelle."
+
+#: src/Admin/Infoboxes.php:47
+#: src/Admin/Welcome.php:175
+#: assets/block/dist/index.js:1
+msgid "Comparison Tables"
+msgstr "Tabelle di Confronto"
+
+#: src/ActivityLogs/ListTable.php:300
+msgid "Component"
+msgstr "Componente"
+
+#: src/Admin/ComparisonTable/Table.php:225
+msgid "Configuration"
+msgstr "Configurazione"
+
+#: src/Admin/ComparisonTable/functions.php:247
+msgid "Confirm selection"
+msgstr "Conferma selezione"
+
+#: src/Admin/Settings/API.php:324
+msgid "Connect"
+msgstr "Collega"
+
+#: src/Admin/Settings/AAWP_API.php:197
+#: src/Admin/Settings/API.php:308
+msgid "Connected"
+msgstr "Collegato"
+
+#: src/Admin/Flyout.php:111
+#: src/Admin/Welcome.php:227
+msgid "Contact Support"
+msgstr "Contatta il Supporto"
+
+#: src/Admin/ComparisonTable/Table.php:171
+#: src/Admin/ComparisonTable/Table.php:684
+msgid "Copy Shortcode"
+msgstr "Copia Shortcode"
+
+#: includes/product-helper-functions.php:984
+msgid "Could not write file %s"
+msgstr "Impossibile scrivere il file %s"
+
+#: src/Admin/Settings/AAWP_API.php:105
+#: src/Admin/Settings/API.php:102
+#: src/ClickTracking/ListTable.php:417
+msgid "Country"
+msgstr "Paese"
+
+#: src/Admin/Welcome.php:170
+msgid "Create automated bestseller lists & set the number of products individually: e.g. Top 3, Top 10 etc."
+msgstr "Crea elenchi automatici di bestseller e imposta il numero di prodotti individualmente: ad es. Top 3, Top 10 ecc."
+
+#: src/Admin/ProductsTable/ListTable.php:225
+#: src/ClickTracking/ListTable.php:410
+msgid "Created At"
+msgstr "Creato A"
+
+#: src/Admin/Settings/API.php:282
+msgid "Creating API Keys"
+msgstr "Creazione di Chiavi API"
+
+#: src/Admin/Settings/General.php:176
+msgid "Credits"
+msgstr "Crediti"
+
+#: src/Admin/Settings/Output.php:527
+msgid "Currency Format"
+msgstr "Formato Valuta"
+
+#: src/ClickTracking/ListTable.php:536
+msgid "Custom"
+msgstr "Personalizzato"
+
+#: src/Admin/ComparisonTable/functions.php:290
+msgid "Custom Button"
+msgstr "Pulsante Personalizzato"
+
+#: src/Admin/Settings/Output.php:150
+msgid "Custom CSS"
+msgstr "CSS Personalizzato"
+
+#: src/Admin/ComparisonTable/functions.php:292
+msgid "Custom HTML"
+msgstr "HTMLPersonalizzato"
+
+#: includes/functions/widgets/class.widget-bestseller.php:128
+#: includes/functions/widgets/class.widget-box.php:120
+#: includes/functions/widgets/class.widget-new-releases.php:130
+msgid "Custom Template:"
+msgstr "Tema personalizzato:"
+
+#: src/Admin/ComparisonTable/functions.php:291
+msgid "Custom Text"
+msgstr "Testo Personalizzato"
+
+#: includes/functions/components/customizations.php:114
+msgid "Custom style"
+msgstr "Stile personalizzato"
+
+#: includes/functions/components/templating.php:31
+msgid "Custom template"
+msgstr "Tema personalizzato"
+
+#: templates/comparison.php:51
+#: templates/comparison.php:56
+msgid "Customer Rating"
+msgstr "Valutazione dei clienti"
+
+#: src/Admin/ComparisonTable/Table.php:267
+msgid "Customizations"
+msgstr "Personalizzazioni"
+
+#: includes/functions/class.extended.php:109
+#: includes/functions/components/customizations.php:50
+#: includes/functions/components/customizations.php:63
+msgid "Dark"
+msgstr "Scuro"
+
+#: includes/admin/dashboard-page.php:18
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: includes/functions/class.fields.php:76
+#: assets/block/dist/index.js:1
+msgid "Data Fields"
+msgstr "Campi dati"
+
+#: src/Admin/Settings/General.php:247
+msgid "Database Garbage Collection"
+msgstr "Raccolta di Rifiuti di Dati"
+
+#: src/Admin/Settings/General.php:370
+#: src/ClickTracking/Init.php:624
+msgid "Date"
+msgstr "Data"
+
+#: src/Admin/Settings/General.php:371
+msgid "Date and time"
+msgstr "Data e ora"
+
+#: src/Admin/Settings/Output.php:519
+#: src/Admin/Settings/Output.php:520
+msgid "Declaration in %1$s"
+msgstr "Dichiarazione in %1$s"
+
+#: src/Admin/AdvancedAds/Ad.php:185
+#: src/Elementor/Widget.php:191
+#: assets/block/dist/index.js:1
+msgid "Default"
+msgstr "Elementi di default"
+
+#: src/Admin/ComparisonTable/Settings.php:102
+msgid "Default Template"
+msgstr "Modello Predefinito"
+
+#: includes/functions/class.bestseller.php:112
+#: includes/functions/class.new-releases.php:109
+msgid "Default items"
+msgstr "Elementi di default"
+
+#: src/Admin/ComparisonTable/Settings.php:122
+msgid "Default style"
+msgstr "Stile predefinito"
+
+#: src/Admin/Settings/Output.php:347
+msgid "Define the maximum length of the description text in the \"list\" template."
+msgstr "Definire la lunghezza massima del testo descrittivo nel modello «elenco»."
+
+#: src/Admin/AdvancedAds/Ad.php:177
+#: src/Admin/ClassicEditor.php:280
+#: assets/block/dist/index.js:1
+msgid "Defines the maximum amount of products which will be shown."
+msgstr "Definisce la quantità massima di prodotti che verranno mostrati."
+
+#: src/Admin/ProductsTable/ListTable.php:77
+#: src/Admin/ProductsTable/ListTable.php:269
+msgid "Delete"
+msgstr "Eliminare"
+
+#: src/ActivityLogs/ListTable.php:462
+msgid "Delete All Logs"
+msgstr "Eliminare Tutti i Registri"
+
+#: includes/admin/product-edit.php:157
+#: src/Admin/ClassicEditor.php:268
+#: src/Admin/Settings/Output.php:94
+#: src/Elementor/Widget.php:218
+#: assets/block/dist/index.js:1
+msgid "Description"
+msgstr "Descrizione"
+
+#: includes/functions.php:186
+msgid "Detail Page"
+msgstr "Pagina dei Dettagli"
+
+#: src/Admin/Welcome.php:215
+msgid "Detailed instructions on how to install, configure and use our plugin, you can find in our documentation."
+msgstr ""
+"Istruzioni dettagliate su come installare, configurare e utilizzare il nostro plugin sono disponibili nella nostra "
+"documentazione."
+
+#: includes/admin/list-overview.php:34
+#: includes/admin/product-overview.php:33
+#: includes/functions/class.extended.php:165
+#: includes/functions/class.extended.php:244
+#: includes/functions/class.extended.php:464
+msgid "Details"
+msgstr "Dettagli"
+
+#: includes/functions/class.extended.php:154
+msgid "Details Button"
+msgstr "Pulsante Dettagli"
+
+#: src/ClickTracking/ListTable.php:413
+msgid "Device"
+msgstr "Dispositivo"
+
+#: includes/functions/class.extended.php:62
+#: includes/functions/class.extended.php:324
+#: includes/functions/class.link.php:113
+#: src/Admin/Settings/General.php:189
+#: src/Admin/Settings/General.php:387
+#: src/Admin/Settings/General.php:420
+#: src/Admin/Settings/General.php:505
+#: src/Admin/Settings/Output.php:320
+msgid "Disabled"
+msgstr "Disabilitato"
+
+#: src/Admin/Settings/General.php:85
+msgid "Discarded Products"
+msgstr "Prodotti Scartati"
+
+#: src/Admin/Settings/General.php:144
+msgid "Disclaimer"
+msgstr "Disclaimer"
+
+#: src/Admin/Settings/API.php:320
+msgid "Disconnect"
+msgstr "Rimuovi"
+
+#: src/Admin/Settings/AAWP_API.php:198
+#: src/Admin/Settings/API.php:310
+msgid "Disconnected"
+msgstr "Scollegato"
+
+#: includes/hooks.php:423
+msgid "Disconnected from Amazon API: <code>%s</code>"
+msgstr "Disconnessione da Amazon API: <code>%s</code>"
+
+#: src/API/Notifications.php:434
+msgid "Dismiss this message"
+msgstr "Ignora questo messaggio"
+
+#: includes/functions/class.extended.php:304
+msgid "Display Amazon Prime logo besides the advertised price, whenever this service is available for the related product."
+msgstr ""
+"Mostra il logo Amazon Prime di fianco al prodotto promosso ogni volta in cui il servizio è disponibile per il prodotto "
+"specifico."
+
+#: src/Elementor/Widget.php:132
+msgid "Display Variant"
+msgstr "Variante di Visualizzazione"
+
+#: includes/functions/widgets/class.widget-bestseller.php:26
+msgid "Display an automated bestseller list."
+msgstr "Mostra automaticamente una lista dei più venduti."
+
+#: includes/functions/widgets/class.widget-new-releases.php:26
+msgid "Display an automated new releases list."
+msgstr "Mostra una lista automatica delle nuove uscite."
+
+#: includes/functions/class.link.php:123
+msgid "Display icon after single links"
+msgstr "Mostra icona dopo il singolo link"
+
+#: includes/functions/widgets/class.widget-box.php:26
+msgid "Display single or multiple product boxes"
+msgstr "Mostra box prodotti singoli o multipli"
+
+#: includes/admin/functions.php:95
+msgid "Displaying a message in case no products were found."
+msgstr "Visualizzazione di un messaggio nel caso in cui non siano stati trovati prodotti."
+
+#: includes/functions/components/templating.php:47
+msgid "Do <u>not</u> enter the file extension! Valid example: <strong>my_template</strong>"
+msgstr "<u>Non</u> inserire l'estensione del file! Esempio corretto: <strong>mio_tema</strong>"
+
+#: src/Admin/Welcome.php:220
+msgid "Do you need assistance?"
+msgstr "Hai bisogno di assistenza?"
+
+#: includes/admin/plugins.php:51
+#: includes/functions/widgets/class.widget-bestseller.php:136
+#: includes/functions/widgets/class.widget-box.php:128
+#: includes/functions/widgets/class.widget-new-releases.php:138
+#: src/Admin/Flyout.php:106
+msgid "Documentation"
+msgstr "Documentazione"
+
+#: src/Admin/Settings/AAWP_API.php:179
+#: src/Admin/Settings/API.php:281
+msgid "Documentation:"
+msgstr "Documentazione:"
+
+#: src/Admin/Settings/Output.php:478
+msgid "Don't show any messages when pricing is not available"
+msgstr "Non mostrare alcun messaggio quando il prezzo non è disponibile"
+
+#: includes/class.aawp-functions.php:796
+msgid ""
+"Due to recent adjustments of the new Amazon API, right now it is not possible to pass a Browse Node ID. Please use a "
+"search term like \"Harry Potter\" instead (<a href=\"%s\" target=\"_blank\" rel=\"nofollow\">Click here for more "
+"details</a>)."
+msgstr ""
+"A causa dei recenti aggiustamenti della nuova API Amazon, al momento non è possibile passare un ID del nodo di "
+"navigazione. Utilizza invece un termine di ricerca come «Harry Potter» (<a href=\"%s\" target=\"_blank\" "
+"rel=\"nofollow\">Clicca qui per maggiori dettagli</a>)."
+
+#: src/Admin/Settings/General.php:294
+msgid ""
+"Due to the terms and conditions of Amazon Associates it's not allowed to store images on your server. The use of this "
+"feature is on your responsibility and may lead into being banned from their affiliate program."
+msgstr ""
+"A causa dei termini e delle condizioni di Amazon Associates, non è consentito archiviare immagini sul tuo server. L'uso "
+"di questa funzione è sotto la tua responsabilità e potrebbe comportare l'esclusione dal loro programma di affiliazione."
+
+#: src/Admin/ComparisonTable/DuplicateTable.php:59
+msgid "Duplicate"
+msgstr "Duplica"
+
+#: src/Admin/ComparisonTable/DuplicateTable.php:58
+msgid "Duplicate this table"
+msgstr "Duplica questa tabella"
+
+#: includes/admin/product-edit.php:110
+msgid "EAN"
+msgstr "EAN"
+
+#: includes/admin/list-edit.php:105
+msgid "Edit"
+msgstr "Modificare"
+
+#: src/Admin/ComparisonTable/Table.php:64
+msgid "Edit Table"
+msgstr "Modifica Tabella"
+
+#: includes/product-helper-functions.php:548
+#: includes/product-helper-functions.php:658
+msgid "Edition no. %d"
+msgstr "Edizione n. %d"
+
+#: includes/functions.php:123
+msgid "Egypt"
+msgstr "Egitto"
+
+#: src/ClickTracking/Settings.php:208
+msgid "Empty Clicks"
+msgstr "Clic Vuoti"
+
+#: src/API/Notifications.php:177
+msgid "Empty response body!"
+msgstr "Corpo di risposta vuoto!"
+
+#: src/ClickTracking/Settings.php:33
+msgid "Enable Click Tracking"
+msgstr "Abilita il Tracciamento dei Clic"
+
+#: src/ClickTracking/Settings.php:52
+msgid "Enable Location (Country) Tracking"
+msgstr "Abilita il Tracciamento della Posizione (Paese)"
+
+#: src/ActivityLogs/Settings.php:43
+msgid "Enable Logging"
+msgstr "Abilita Registrazione"
+
+#: src/Admin/Settings/Output.php:318
+msgid "Enabled"
+msgstr "Abilitato"
+
+#: src/ActivityLogs/ListTable.php:381
+#: src/ActivityLogs/ListTable.php:384
+#: src/ActivityLogs/ListTable.php:386
+#: src/ClickTracking/Export.php:70
+#: src/ClickTracking/Export.php:71
+#: src/ClickTracking/ListTable.php:501
+#: src/ClickTracking/ListTable.php:504
+#: src/ClickTracking/ListTable.php:506
+msgid "End date"
+msgstr "Data di fine"
+
+#: src/Admin/ComparisonTable/Table.php:635
+msgid "Enter ASIN..."
+msgstr "Inserisci l'ASIN..."
+
+#: src/Admin/ComparisonTable/Table.php:443
+msgid "Enter ASIN ..."
+msgstr "Inserisci l'ASIN..."
+
+#: src/Admin/ComparisonTable/Table.php:328
+msgid "Enter a label or leave empty..."
+msgstr "Inserisci un'etichetta o lascia vuoto..."
+
+#: includes/functions/widgets/class.widget-bestseller.php:105
+#: includes/functions/widgets/class.widget-new-releases.php:105
+msgid "Enter a search term such as \"smartphone\""
+msgstr "Inserisci un termine di ricerca come «smartphone»"
+
+#: src/Admin/ComparisonTable/Table.php:553
+msgid "Enter button text..."
+msgstr "Inserisci il testo del pulsante..."
+
+#: src/Admin/ComparisonTable/Table.php:559
+msgid "Enter button url..."
+msgstr "Inserisci l'URL del pulsante..."
+
+#: src/Admin/ComparisonTable/functions.php:237
+msgid "Enter search term..."
+msgstr "Inserisci il termine di ricerca..."
+
+#: src/Admin/Welcome.php:109
+msgid "Enter the license key in the plugin settings that you received when you purchased AAWP."
+msgstr "Inserisci la chiave di licenza nelle impostazioni del plug-in che hai ricevuto quando hai acquistato AAWP."
+
+#: src/Admin/Welcome.php:118
+#. translators: %s - docs link.
+msgid ""
+"Enter your Amazon API Key. If you have questions about this, read our <a href=\"%s\" target=\"_blank\" rel=\"noopener "
+"noreferer\">documentation</a>."
+msgstr ""
+"Inserisci la tua chiave API Amazon. Se hai domande a riguardo, leggi la nostra <a href=\"%s\" target=\"_blank\" "
+"rel=\"noopener noreferer\">documentazione</a> ."
+
+#: includes/functions/class.link.php:132
+msgid "Example"
+msgstr "Esempio"
+
+#: src/ClickTracking/Settings.php:43
+msgid "Exclude User Roles"
+msgstr "Escludi Ruoli Utente"
+
+#: src/Admin/ComparisonTable/Table.php:71
+msgid "Featured Image"
+msgstr "Immagine in Primo Piano"
+
+#: src/Admin/Settings/General.php:515
+msgid "Feel free to spread it to the world if you are happy with this plugin and want to support me :)"
+msgstr "Aiutaci a spargere la voce al mondo se sei felice di usare questo plugin e vuoi supportare il mio lavoro :)"
+
+#: src/API/Notifications.php:187
+msgid "Fetched Notifications Feed!"
+msgstr "Feed delle Notifiche Recuperate!"
+
+#: src/ActivityLogs/ListTable.php:432
+#: src/ClickTracking/Init.php:541
+#: assets/block/dist/index.js:1
+msgid "Filter"
+msgstr "Filtro"
+
+#: src/ClickTracking/Init.php:531
+#: assets/block/dist/index.js:1
+msgid "Filter By"
+msgstr "Filtra Per"
+
+#: src/ActivityLogs/ListTable.php:346
+msgid "Filter by component"
+msgstr "Filtrare per componente"
+
+#: src/Admin/Welcome.php:194
+msgid "First Class Customer Support"
+msgstr "Assistenza Clienti di Prima Classe"
+
+#: src/Admin/ComparisonTable/Settings.php:139
+msgid "Font color"
+msgstr "Colore del carattere"
+
+#: src/Admin/Welcome.php:206
+msgid "For all newcomers, we have created a detailed guide, which should make your start with AAWP as easy as possible."
+msgstr ""
+"Per tutti i nuovi arrivati, abbiamo creato una guida dettagliata, che dovrebbe rendere il tuo inizio con AAWP il più "
+"semplice possibile."
+
+#: includes/functions/components/affiliate-links-extended.php:54
+msgid ""
+"For more information about \"add to cart links\" please take a look into the <a href=\"%s\" target=\"_blank\">official "
+"documentation</a> on Amazon Associates."
+msgstr ""
+"Per maggiori informazioni riguardo \"links per aggiungere al carrello\" fai riferimento alla <a href=\"%s\" "
+"target=\"_blank\">documentazione ufficiale</a> di Amazon Associates."
+
+#: src/Admin/Settings/Output.php:234
+msgid "For more information please <a href=\"%s\" target=\"_blank\">take a look at this article</a>."
+msgstr "Per ulteriori informazioni, si prega di <a href=\"%s\" target=\"_blank\">consultare questo articolo</a>."
+
+#: includes/functions.php:125
+msgid "France"
+msgstr "Francia"
+
+#: src/Admin/Settings/Functions.php:26
+#: src/Admin/Settings/Functions.php:45
+msgid "Functions"
+msgstr "Funzioni"
+
+#: src/Admin/Settings/Output.php:213
+msgid "GDPR relevant"
+msgstr "GDPR pertinente"
+
+#: includes/functions/components/geotargeting.php:42
+msgid "GDPR warning"
+msgstr "Avviso GDPR"
+
+#: src/Admin/Settings/General.php:25
+#: src/Admin/Settings/General.php:42
+#: src/Admin/Settings/Output.php:461
+#: src/Admin/Tools.php:71
+msgid "General"
+msgstr "Generale"
+
+#: src/Elementor/Widget.php:307
+msgid "Generated Shortcode"
+msgstr "Shortcode Generato"
+
+#: includes/functions/components/geotargeting.php:42
+#: src/Admin/Settings/Geotargeting.php:27
+#: src/Admin/Settings/Geotargeting.php:48
+#: src/Admin/Settings/Geotargeting.php:92
+msgid "Geotargeting"
+msgstr "Geolocalizzazione"
+
+#: includes/functions.php:124
+msgid "Germany"
+msgstr "Germania"
+
+#: src/Admin/Menu.php:70
+#: src/Admin/Welcome.php:55
+msgid "Get Started"
+msgstr "Inizia"
+
+#: includes/functions/components/stores.php:52
+msgid "Get local Tracking ID"
+msgstr "Ottieni Tracking ID Locale"
+
+#: includes/functions/class.extended.php:106
+msgid "Green"
+msgstr "Verde"
+
+#: src/ClickTracking/Init.php:527
+msgid "Group By"
+msgstr "Raggruppa per"
+
+#: src/Admin/Welcome.php:148
+msgid "Gutenberg Block"
+msgstr "Blocco Gutenberg"
+
+#: src/Admin/Settings/Output.php:315
+msgid "HTML formatting"
+msgstr "Formattazione HTML"
+
+#: includes/product-helper-functions.php:342
+msgid "Hardcover Book"
+msgstr "Libro con Copertina rigida"
+
+#: src/ShortenLinks/Settings.php:103
+msgid "Heads up! Bitly Access Token is required for the Shortened Affiliate links to work."
+msgstr "Attenzione! Il Token di Accesso Bitly è necessario per il funzionamento dei link Affiliati Abbreviati."
+
+#: src/ShortenLinks/Settings.php:109
+msgid "Heads up! Bitly failed to create short links last time with the response below:"
+msgstr "Attenzione! Bitly non è riuscito a creare link brevi l'ultima volta con la risposta qui sotto:"
+
+#: src/Elementor/Widget.php:285
+#. translators: %s - AAWP documentation link.
+msgid ""
+"Heads up! The section below is intended for advanced users. Please <a href=\"%s\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">check out our complete guide</a> and adjust the shortcode generated below."
+msgstr ""
+"Dritta! La sezione seguente è destinata agli utenti avanzati. Consulta <a href=\"%s\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">la nostra guida completa</a> e modifica lo shortcode generato di seguito."
+
+#: src/API/Notifications.php:538
+msgid "Help us to improve AAWP"
+msgstr "Aiutaci a migliorare AAWP"
+
+#: src/Admin/Welcome.php:143
+msgid "Here's a selection of the most popular features of our plugin."
+msgstr "Ecco una selezione delle funzionalità più popolari del nostro plugin."
+
+#: includes/functions/class.extended.php:294
+#: src/Admin/ComparisonTable/functions.php:262
+#: src/Admin/Settings/Output.php:374
+#: src/Admin/Settings/Output.php:401
+#: src/Admin/Settings/Output.php:417
+msgid "Hide"
+msgstr "Nascondi"
+
+#: src/Admin/Settings/Output.php:455
+msgid "Hide advertised price"
+msgstr "Nascondi prezzo pubblicizzato"
+
+#: src/Admin/Settings/Output.php:560
+msgid "Hide button"
+msgstr "Pulsante Nascondi"
+
+#: src/Admin/Settings/Output.php:464
+msgid "Hide decimal places for prices"
+msgstr "Nascondi posizioni decimali per i prezzi"
+
+#: src/Admin/Settings/Output.php:338
+msgid "Hide description"
+msgstr "Descrizione"
+
+#: src/Admin/Settings/Output.php:596
+msgid "Hide icon"
+msgstr "Nascondi icona"
+
+#: includes/admin/functions.php:99
+msgid "Hide notice for public visitors"
+msgstr "Nascondi avviso per i visitatori pubblici"
+
+#: src/Admin/ComparisonTable/functions.php:263
+msgid "Hide on mobile devices only"
+msgstr "Nascondi solo su dispositivi mobili"
+
+#: src/Admin/Settings/General.php:211
+msgid "Hide products"
+msgstr "Nascondi prodotti"
+
+#: src/Admin/Settings/Output.php:270
+msgid "High"
+msgstr "Alto"
+
+#: src/Admin/ComparisonTable/Table.php:608
+msgid "Highlight Product:"
+msgstr "Evidenziare il Prodotto:"
+
+#: src/Admin/ComparisonTable/Table.php:349
+msgid "Highlight row"
+msgstr "Evidenzia riga"
+
+#: src/Admin/ComparisonTable/Settings.php:132
+msgid "Highlight rows"
+msgstr "Evidenzia le righe"
+
+#: src/Admin/AdvancedAds/Ad.php:186
+#: src/Elementor/Widget.php:192
+#: assets/block/dist/index.js:1
+msgid "Horizontal"
+msgstr "Orizzontale"
+
+#: src/Admin/Welcome.php:105
+msgid "How to Get Started"
+msgstr "Come Iniziare"
+
+#: src/ActivityLogs/ListTable.php:297
+#: src/Admin/ProductsTable/ListTable.php:214
+#: src/ClickTracking/ListTable.php:402
+msgid "ID"
+msgstr "ID"
+
+#: includes/admin/product-edit.php:116
+msgid "ISBN"
+msgstr "ISBN"
+
+#: includes/functions/class.link.php:121
+#: src/Admin/Settings/Output.php:588
+msgid "Icon"
+msgstr "Icona"
+
+#: src/Admin/Settings/Output.php:213
+msgid "Image Proxy"
+msgstr "Proxy dell'Immagine"
+
+#: src/Admin/Settings/Output.php:266
+msgid "Image Quality"
+msgstr "Qualità Immagine"
+
+#: src/Admin/Settings/Output.php:248
+#: assets/block/dist/index.js:1
+msgid "Image Size"
+msgstr "Dimensioni Immagine"
+
+#: includes/admin/product-edit.php:140
+#: src/Admin/Settings/General.php:288
+msgid "Images"
+msgstr "Immagini"
+
+#: src/Admin/Settings/General.php:294
+msgid "Important note:"
+msgstr "Nota importante:"
+
+#: src/Admin/Settings/Output.php:435
+msgid "In case some ratings do not show up correctly, please <a href=\"%s\" target=\"_blank\">take a look at this article</a>."
+msgstr ""
+"Se alcune valutazioni non vengono visualizzate correttamente, si prega di <a href=\"%s\" target=\"_blank\">consultare "
+"questo articolo</a>."
+
+#: includes/functions/class.extended.php:339
+msgid "In case you created custom templates, please take a look into the documentation."
+msgstr "Se hai realizzato dei temi personalizzati, per favore leggi la documentazione."
+
+#: includes/functions/components/customizations.php:145
+msgid ""
+"In case you want to replace the star rating icons, please take a look into the <a href=\"%s\" "
+"target=\"_blank\">documentation</a>."
+msgstr ""
+"Se vuoi sostituire le icone a forma di stella per i voti, per favore fai riferimento alla <a href=\"%s\" "
+"target=\"_blank\">documentazione</a>."
+
+#: includes/functions/widgets/class.widget-box.php:101
+msgid ""
+"In order to show more than one box, simply enter multiple ASIN/ISBN and separate them with comma: e.g. "
+"<em>B00NGOD2OI,3551559007</em>"
+msgstr ""
+"Per mostrare più di un box, inserisci semplicemente i codici ASIN/ISBN separati da una virgola: ad esempio "
+"<em>B00NGOD2OI,3551559007</em>"
+
+#: src/Admin/Settings/API.php:264
+msgid ""
+"In order to use this plugin you have to register as an Amazon Associate, signup for using the Amazon Product "
+"Advertising API and receiving your personal API credentials. Please take a look into the documentation in case you need "
+"any assistance."
+msgstr ""
+"Per usare il plugin ti devi registrare come Affiliato Amazon, registrarti per usare le API Amazon Product Advertising e "
+"ricevere le tue credenziali per le API. Per favore, leggi la documentazione se hai bisogno di assistenza."
+
+#: src/Admin/Settings/Output.php:262
+msgid "In the end it depends on the selected template how it handles the final image size."
+msgstr "In definitiva, le dimensioni effettive dell'immagine dipendono da come viene gestita dal template selezionato"
+
+#: includes/admin/functions.php:25
+msgid "Inactive"
+msgstr "Inattivo"
+
+#: src/Admin/Welcome.php:180
+msgid "Increase Conversion and Click-through rates (CTR)"
+msgstr "Aumenta le percentuali di Conversione e di Clic (CTR)"
+
+#: src/Admin/Welcome.php:101
+msgid "Increase the value of your affiliate page and your earned commissions!"
+msgstr "Aumenta il valore della tua pagina di affiliazione e delle tue commissioni guadagnate!"
+
+#: includes/functions.php:126
+msgid "India"
+msgstr "India"
+
+#: src/Admin/ClassicEditor.php:303
+msgid "Insert"
+msgstr "Inserisci"
+
+#: src/Admin/ComparisonTable/Table.php:75
+msgid "Insert into table"
+msgstr "Inserire nella tabella"
+
+#: src/Admin/ProductsTable/ListTable.php:326
+msgid "Invalid"
+msgstr "Non valido"
+
+#: src/Admin/ComparisonTable/ShortcodeHandler.php:39
+msgid "Invalid table id."
+msgstr "ID tabella non valido."
+
+#: includes/functions.php:127
+msgid "Italy"
+msgstr "Italia"
+
+#: includes/admin/list-overview.php:35
+msgid "Items"
+msgstr "Elementi"
+
+#: includes/functions.php:128
+msgid "Japan"
+msgstr "Giappone"
+
+#: includes/functions/deprecated/class.widget.php:103
+msgid "Key:"
+msgstr "Chiave:"
+
+#: src/Admin/AdvancedAds/Ad.php:161
+#: src/Admin/ClassicEditor.php:261
+#: src/Elementor/Widget.php:178
+#: assets/block/dist/index.js:1
+msgid "Keywords"
+msgstr "Parole chiave"
+
+#: includes/functions/class.bestseller.php:118
+#: includes/functions/class.extended.php:205
+#: includes/functions/class.new-releases.php:115
+#: src/Admin/Settings/Output.php:599
+msgid "Label"
+msgstr "Etichetta"
+
+#: src/Admin/ComparisonTable/Settings.php:112
+#: src/Admin/ComparisonTable/Table.php:276
+msgid "Labels"
+msgstr "Etichette"
+
+#: src/Admin/Settings/Output.php:253
+#: src/Admin/Settings/Output.php:377
+#: assets/block/dist/index.js:1
+msgid "Large"
+msgstr "Grande"
+
+#: src/ClickTracking/ListTable.php:530
+msgid "Last 30 days"
+msgstr "Ultimi 30 giorni"
+
+#: src/ClickTracking/ListTable.php:529
+msgid "Last 7 days"
+msgstr "Ultimi 7 giorni"
+
+#: includes/admin/list-overview.php:38
+#: includes/admin/product-overview.php:35
+#: src/Admin/SiteHealth.php:83
+msgid "Last Update"
+msgstr "Ultimo Aggiornamento"
+
+#: src/ClickTracking/ListTable.php:532
+msgid "Last month"
+msgstr "Mese scorso"
+
+#: includes/admin/list-edit.php:116
+#: includes/admin/product-edit.php:238
+msgid "Last update"
+msgstr "Ultimo aggiornamento"
+
+#: includes/admin/product-edit.php:178
+#: includes/admin/product-edit.php:188
+msgid "Last update: %s"
+msgstr "Ultimo aggiornamento: %s"
+
+#: src/Admin/Settings/General.php:431
+msgid "Last update on %last_update% / Affiliate links / Images from Amazon Product Advertising API"
+msgstr "Ultimo aggiornamento %last_update% / Link di affiliazione / Immagini da Amazon Product Advertising API"
+
+#: src/ClickTracking/ListTable.php:534
+msgid "Last year"
+msgstr "L'anno scorso"
+
+#: includes/functions/components/customizations.php:49
+#: includes/functions/components/customizations.php:62
+msgid "Light"
+msgstr "Leggero"
+
+#: src/Admin/Settings/Output.php:174
+msgid "Limit length"
+msgstr "Limite della lunghezza"
+
+#: src/Admin/Settings/Output.php:297
+msgid "Limit length for each list point"
+msgstr "Limita la lunghezza per ogni punto della lista"
+
+#: templates/comparison.php:91
+#: templates/comparison.php:96
+#: templates/table.php:73
+#: assets/block/dist/index.js:1
+msgid "Link"
+msgstr "Link"
+
+#: src/Admin/ComparisonTable/Table.php:362
+msgid "Link output"
+msgstr "Uscita di collegamento"
+
+#: includes/functions/class.extended.php:210
+#: includes/functions/components/geotargeting.php:51
+#: src/Admin/Settings/Output.php:398
+msgid "Link target"
+msgstr "Destinazione Link"
+
+#: includes/functions/class.link.php:19
+#: includes/functions/class.link.php:85
+#: includes/functions/class.link.php:106
+#: assets/block/dist/index.js:1
+msgid "Links"
+msgstr "Link"
+
+#: includes/functions/components/templating.php:29
+#: src/Admin/AdvancedAds/Ad.php:188
+#: src/Elementor/Widget.php:194
+#: assets/block/dist/index.js:1
+msgid "List"
+msgstr "Lista"
+
+#: src/Admin/Settings/Output.php:334
+msgid "List template"
+msgstr "Tema personalizzato"
+
+#: src/Admin/Settings/Output.php:617
+msgid "Load Assets Globally"
+msgstr "Carica Risorse a livello Globale"
+
+#: src/ActivityLogs/ListTable.php:39
+msgid "Log"
+msgstr "Registro"
+
+#: src/ActivityLogs/Settings.php:52
+msgid "Log Retention Period (Days)"
+msgstr "Periodo di Conservazione dei Registri (giorni)"
+
+#: src/ActivityLogs/ListTable.php:38
+#: src/Admin/Tools.php:81
+msgid "Logs"
+msgstr "Registri"
+
+#: src/ActivityLogs/DB.php:72
+msgid "Logs cleared before %s"
+msgstr "Registri cancellati prima di %s"
+
+#: src/ActivityLogs/Settings.php:53
+msgid "Logs older than the selected period will be permanently deleted from the database."
+msgstr "I registri più vecchi del periodo selezionato verranno eliminati definitivamente dal database."
+
+#: src/Admin/ComparisonTable/Table.php:616
+msgid "Maybe enter text ..."
+msgstr "Forse inserisci del testo..."
+
+#: src/Admin/Settings/Output.php:252
+#: src/Admin/Settings/Output.php:376
+#: assets/block/dist/index.js:1
+msgid "Medium"
+msgstr "Media"
+
+#: src/ActivityLogs/ListTable.php:301
+msgid "Message"
+msgstr "Messaggio"
+
+#: includes/functions.php:129
+msgid "Mexico"
+msgstr "Messico"
+
+#: src/ShortenLinks/Settings.php:84
+#. translators: %1$s - URL to the documentation.
+msgid "More information about the Bitly Access Token can be found in our <a href=\"%s\" target=\"_blank\">documentation</a>."
+msgstr ""
+"Ulteriori informazioni sul Token di Accesso Bitly sono disponibili nella nostra <a href=\"%s\" "
+"target=\"_blank\">documentazione</a> ."
+
+#: src/Admin/Settings/General.php:259
+msgid ""
+"More information about the database garbage collection can be found in our <a href=\"%s\" "
+"target=\"_blank\">documentation</a>."
+msgstr ""
+"Se vuoi sostituire le icone a forma di stella per i voti, per favore fai riferimento alla <a href=\"%s\" "
+"target=\"_blank\">documentazione</a>."
+
+#: src/Admin/AdvancedAds/Ad.php:138
+#: assets/block/dist/index.js:1
+msgid "Multiple ASIN values can be separated by comma."
+msgstr "Più valori ASIN possono essere separati da una virgola."
+
+#: src/Admin/Menu.php:69
+msgid "Need Help?"
+msgstr "Hai bisogno di aiuto?"
+
+#: includes/functions/widgets/class.widget-bestseller.php:134
+#: includes/functions/widgets/class.widget-box.php:126
+#: includes/functions/widgets/class.widget-new-releases.php:136
+msgid "Need help?"
+msgstr "Hai bisogno di aiuto?"
+
+#: includes/functions.php:130
+msgid "Netherlands"
+msgstr "Paesi Bassi"
+
+#: includes/functions/class.new-releases.php:328
+msgid "New"
+msgstr "Nuovo"
+
+#: includes/admin/functions.php:55
+#: includes/functions/class.new-releases.php:20
+#: includes/functions/class.new-releases.php:70
+#: includes/functions/class.new-releases.php:316
+msgid "New Releases"
+msgstr "Ultime Novità"
+
+#: src/Admin/ComparisonTable/Table.php:63
+msgid "New Table"
+msgstr "Nuova Tabella"
+
+#: src/API/Notifications.php:442
+msgid "Next message"
+msgstr "Messaggio successivo"
+
+#: src/Admin/ComparisonTable/Table.php:532
+msgid "No"
+msgstr "No"
+
+#: src/API/Notifications.php:390
+msgid "No, I don't want to help"
+msgstr "No, non voglio aiutare"
+
+#: includes/class.aawp-functions.php:765
+msgid "No."
+msgstr "No."
+
+#: src/ClickTracking/ListTable.php:607
+msgid "No clicks found."
+msgstr "Nessun clic trovato."
+
+#: src/ClickTracking/Init.php:480
+msgid "No clicks found with the selected filters."
+msgstr "Nessun clic trovato con i filtri selezionati."
+
+#: src/ActivityLogs/ListTable.php:446
+msgid "No logs found."
+msgstr "Nessun registro trovato."
+
+#: src/API/Product.php:101
+msgid "No product found or invalid ASIN: <code> %s </code>"
+msgstr "Nessun prodotto trovato o ASIN non valido: <code> %s </code>"
+
+#: includes/admin/ajax.php:135
+#: includes/admin/ajax.php:139
+#: includes/admin/functions.php:89
+#: includes/class.template-handler.php:271
+#: src/Admin/ProductsTable/ListTable.php:50
+#: src/API/Search.php:112
+msgid "No products found."
+msgstr "Nessun prodotto trovato."
+
+#: templates/comparison.php:57
+#: templates/deprecated/bestseller_table.php:46
+#: templates/deprecated/box_table.php:44
+#: templates/table.php:56
+msgid "No ratings yet"
+msgstr "Nessuna recensione"
+
+#: includes/admin/product-edit.php:151
+msgid "No thumbnail available."
+msgstr "Nessuna miniatura disponibile."
+
+#: includes/admin/functions.php:29
+msgid "Not available via API"
+msgstr "Non disponibile tramite API"
+
+#: includes/admin/functions.php:27
+#: src/Admin/ComparisonTable/Table.php:69
+msgid "Not found"
+msgstr "Non trovato"
+
+#: src/Admin/ComparisonTable/Table.php:70
+msgid "Not found in Trash"
+msgstr "Non trovato nel Cestino"
+
+#: includes/functions/class.extended.php:339
+#: src/Admin/Settings/Output.php:431
+msgid "Note:"
+msgstr "Nota:"
+
+#: includes/functions/class.bestseller.php:122
+#: includes/functions/class.box.php:109
+#: includes/functions/class.fields.php:97
+#: includes/functions/class.link.php:140
+#: includes/functions/class.new-releases.php:119
+msgid "Notices"
+msgstr "Avvisi"
+
+#: src/API/Notifications.php:430
+msgid "Notifications"
+msgstr "Notifiche"
+
+#: src/Admin/AdvancedAds/Ad.php:176
+#: src/Admin/ClassicEditor.php:280
+msgid "Number of Items"
+msgstr "Numero di Elementi"
+
+#: src/Elementor/Widget.php:243
+#: assets/block/dist/index.js:1
+msgid "Number of items"
+msgstr "Numero di elementi"
+
+#: src/Admin/Settings/Output.php:288
+msgid "Number of list points"
+msgstr "Numero di punti della lista"
+
+#: src/Admin/AdvancedAds/Ad.php:143
+msgid "OR,"
+msgstr "O,"
+
+#: src/ClickTracking/ListTable.php:412
+msgid "OS"
+msgstr "OS"
+
+#: includes/functions.php:191
+msgid "Offers"
+msgstr "Offerte"
+
+#: includes/class.template-handler.php:261
+msgid "Only admins can see this error message."
+msgstr "Solo gli amministratori possono vedere questo messaggio di errore."
+
+#: src/Admin/ComparisonTable/Table.php:570
+msgid "Open in new window"
+msgstr "Apri in una nuova finestra"
+
+#: includes/functions/class.extended.php:215
+msgid "Open links in a new window or tab"
+msgstr "Apri link in un nuovo tab o finestra"
+
+#: includes/functions/class.extended.php:108
+msgid "Orange"
+msgstr "Arancione"
+
+#: includes/admin/hooks.php:97
+msgid ""
+"Our plugin has built-in <strong>Accelerated Mobile Pages</strong> support for the <a href=\"%s\">official AMP "
+"plugin</a>. We recommend to <u>do not use any other plugin</u>."
+msgstr ""
+"Il nostro plugin ha il supporto integrato per <strong>Pagine Mobili Accelerate</strong> per il <a href=\"%s\">plugin "
+"AMP ufficiale</a>. Consigliamo di <u>non utilizzare nessun altro plugin</u>."
+
+#: includes/functions/class.extended.php:344
+msgid "Our plugin has it's own %s, which works more reliably and gives you more ways to analyze."
+msgstr "Il nostro plugin ha un proprio %s, che funziona in modo più affidabile e offre più possibilità di analisi."
+
+#: src/Admin/Welcome.php:181
+msgid ""
+"Our product displays are designed to catch the visitor's attention and uses familiar patterns that get the visitor to "
+"click & buy!"
+msgstr ""
+"I nostri espositori di prodotti sono progettati per attirare l'attenzione del visitatore e utilizzano schemi familiari "
+"che spingono il visitatore a fare clic e acquistare!"
+
+#: includes/admin/functions.php:157
+msgid "Outdated"
+msgstr "Obsoleto"
+
+#: src/Admin/Settings/Output.php:25
+#: src/Admin/Settings/Output.php:43
+msgid "Output"
+msgstr "Output"
+
+#: src/Admin/Settings/Output.php:642
+msgid "Output custom CSS styles"
+msgstr "Output degli stili CSS personalizzati"
+
+#: includes/functions/widgets/class.widget-bestseller.php:139
+#: includes/functions/widgets/class.widget-box.php:130
+#: includes/functions/widgets/class.widget-new-releases.php:141
+msgid "PHP-Templating"
+msgstr "PHP-Modellazione"
+
+#: src/Admin/Settings/Output.php:216
+msgid ""
+"PHP \"allow_url_fopen\" is not activated on your server. Please activate it on your own or get in touch with the "
+"support of your hosting provider."
+msgstr ""
+"PHP «allow_url_fopen» non è attivato sul tuo server. Per favore attivalo da solo o mettiti in contatto con il supporto "
+"del tuo provider di hosting."
+
+#: src/Admin/ComparisonTable/Table.php:59
+msgid "Parent Table:"
+msgstr "Tabella Principale:"
+
+#: src/Admin/Settings/Output.php:486
+msgid "Percentage"
+msgstr "Percentuale"
+
+#: src/Admin/Welcome.php:150
+msgid "Place products easily and conveniently via our Interactive Gutenberg Block."
+msgstr "Posiziona i prodotti facilmente e comodamente tramite il nostro blocco Gutenberg interattivo."
+
+#: src/ClickTracking/Init.php:486
+#. translators: %s - AAWP Settings Page.
+msgid "Please <a href=\"%s\">enable click tracking</a> to track Amazon affiliate links clicks."
+msgstr "Si prega di <a href=\"%s\">attivare il tracciamento dei clic</a> per tracciare i clic dei link di affiliazione Amazon."
+
+#: includes/functions/deprecated/class.widget.php:19
+msgid "Please do not use this widget anymore."
+msgstr "Per favore, non usare più questo widget."
+
+#: src/Admin/Settings/Output.php:647
+msgid ""
+"Please don't use the <code>style</code> tag. Simply paste you CSS classes/definitions e.g. <code>.aawp .aawp-product { "
+"background-color: #000; }</code> or <code>.aawp .aawp-product--horizontal { background-color: #000; }</code>"
+msgstr ""
+"Per favore non usare il tag <code>style</code>. Semplicemente incolla le tue classi/definizioni di CSS ad es. "
+"<code>.aawp .aawp-product { background-color: #000; }</code> o <code>.aawp .aawp-product--horizontal { "
+"background-color: #000; }</code>"
+
+#: includes/functions/widgets/class.widget-bestseller.php:131
+#: includes/functions/widgets/class.widget-box.php:123
+#: includes/functions/widgets/class.widget-new-releases.php:133
+msgid "Please enter the custom template name without the file extension: e.g. <em>my_widget</em>"
+msgstr "Per favore, inserisci il nome del tema personalizzato senza l'estensione del file: ad esempio e.g. <em>mio_tema</em>"
+
+#: src/Admin/Settings/API.php:347
+msgid ""
+"Please make sure that your server is running PHP version %s or higher. In some cases, an older PHP version was the "
+"cause of various API problems."
+msgstr ""
+"Assicurati che il tuo server esegua la versione PHP %s o superiore. In alcuni casi, una versione precedente di PHP è "
+"stata la causa di vari problemi API."
+
+#: includes/functions/class.extended.php:75
+msgid ""
+"Please note that Amazon has not published an explicit statement yet, whether they allow shortened and therefore cloaked "
+"affiliate links or not. Making use of this functionality is on your own risk and might result into a exclusion of their "
+"partner program. <a href=\"%s\">Read more</a> about the supported services, their functionality and some examples."
+msgstr ""
+"Per favore considera che Amazon non ha pubblicato alcuna dichiarazione esplicita ancora, sul fatto che sia permesso o "
+"meno usare links di affiliazione accorciati con cloaking oppure no. Fare uso di questa funzionalità è a vostro rischio "
+"e potrebbe causare il ban dal programma di affiliazione. <a href=\"%s\">Leggi di più</a> sui servizi supportati, le "
+"relative funzionalità e alcuni esempi."
+
+#: includes/functions/deprecated/class.widget.php:85
+#: includes/functions/widgets/functions.php:61
+#: src/Admin/ComparisonTable/Table.php:336
+msgid "Please select..."
+msgstr "Per favore seleziona..."
+
+#: src/ClickTracking/Init.php:481
+msgid "Please select a different dates or check back later."
+msgstr "Si prega di selezionare un'altra data o tornare più tardi."
+
+#: templates/deprecated/bestseller_table.php:14
+#: templates/deprecated/box_table.php:14
+msgid "Please swipe over the table to view more."
+msgstr "Per favore, scorri sulla tabella per visualizzarne di più."
+
+#: src/Admin/Settings/API.php:355
+msgid ""
+"Please take a look at our article \"<a href=\"%s\" target=\"_blank\">Amazon API “not connected” – Frequent causes</a>\" "
+"in order to solve this problem."
+msgstr ""
+"Dai un'occhiata al nostro articolo \"<a href=\"%s\" target=\"_blank\">API Amazon «non connessa» — Cause frequenti</a> "
+"\"per risolvere questo problema."
+
+#: includes/functions/components/geotargeting.php:59
+msgid ""
+"Please take a look into the <a href=\"%s\" target=\"_blank\">documentation</a> for more information about the "
+"geotargeting feature."
+msgstr ""
+"Per favore, leggi la <a href=\"%s\" target=\"_blank\">documentation</a> per maggiori informazioni riguardo la "
+"funzionalità di geolocalizzazione."
+
+#: includes/functions/components/templating.php:50
+msgid "Please take a look into the documentation how to use custom templating."
+msgstr "Per favore, leggi la documentazione su come usare i temi personalizzati."
+
+#: src/ActivityLogs/ListTable.php:336
+msgid "Plugin Update"
+msgstr "Aggiornamento del Plugin"
+
+#: includes/admin/hooks.php:115
+msgid "Plugin database upgrade finished. Enjoy all the new options!"
+msgstr "Aggiornamento del database del plugin terminato. Divertiti con le nuove opzioni!"
+
+#: includes/admin/hooks.php:124
+msgid "Plugin settings has been successfully reset."
+msgstr "Le impostazioni del plugin sono state reimpostate con successo."
+
+#: includes/functions.php:131
+msgid "Poland"
+msgstr "Polonia"
+
+#: includes/functions/class.extended.php:169
+#: src/Admin/AdvancedAds/Ad.php:207
+#: src/Admin/ProductsTable/ListTable.php:216
+#: src/Admin/Settings/Output.php:547
+#: src/ClickTracking/ListTable.php:404
+#: templates/comparison.php:20
+#: templates/comparison.php:25
+#: templates/deprecated/bestseller_table.php:20
+#: templates/deprecated/box_table.php:19
+#: templates/table.php:22
+#: templates/table.php:41
+msgid "Preview"
+msgstr "Anteprima"
+
+#: src/API/Notifications.php:438
+msgid "Previous message"
+msgstr "Messaggio precedente"
+
+#: src/Admin/ClassicEditor.php:271
+#: src/Admin/ComparisonTable/functions.php:281
+#: src/Elementor/Widget.php:221
+#: templates/comparison.php:69
+#: templates/comparison.php:74
+#: templates/deprecated/bestseller_table.php:24
+#: templates/deprecated/box_table.php:23
+#: templates/table.php:28
+#: templates/table.php:64
+#: assets/block/dist/index.js:1
+msgid "Price"
+msgstr "Prezzo"
+
+#: src/Admin/Settings/General.php:392
+msgid "Price incl. tax, excl. shipping"
+msgstr "Prezzo tasse incl., escluse spedizioni"
+
+#: includes/functions/class.fields.php:271
+msgid "Price not available"
+msgstr "Prezzo non disponibile"
+
+#: src/Admin/Settings/Output.php:493
+msgid "Price reduction"
+msgstr "Riduzione di prezzo"
+
+#: src/Admin/Settings/Output.php:112
+msgid "Pricing"
+msgstr "Prezzo"
+
+#: src/Admin/ComparisonTable/functions.php:282
+msgid "Prime Status"
+msgstr "Stato Prime"
+
+#: src/ActivityLogs/ListTable.php:332
+#: templates/comparison.php:35
+#: templates/comparison.php:40
+#: templates/deprecated/bestseller_table.php:21
+#: templates/deprecated/box_table.php:20
+#: templates/table.php:23
+#: templates/table.php:46
+msgid "Product"
+msgstr "Prodotto"
+
+#: src/Admin/ProductsTable/ListTable.php:466
+#. translators: %s Product ID.
+msgid "Product <code>#%s</code> deleted via products listtable."
+msgstr "Prodotto <code>#%s</code> eliminato tramite elenco prodotti."
+
+#: src/Admin/ProductsTable/ListTable.php:482
+#. translators: %s Product ID.
+msgid "Product <code>#%s</code> renewed via products listtable."
+msgstr "Prodotto <code>#%s</code> rinnovato tramite elenco prodotti."
+
+#: src/Admin/Welcome.php:163
+#: assets/block/dist/index.js:1
+msgid "Product Box"
+msgstr "Scatola del Prodotto"
+
+#: src/Admin/ComparisonTable/functions.php:232
+msgid "Product Search"
+msgstr "Ricerca Prodotti"
+
+#: src/Admin/Settings/Output.php:402
+msgid "Product details"
+msgstr "Dettagli del prodotto"
+
+#: src/Admin/ComparisonTable/Table.php:439
+msgid "Product no. %d"
+msgstr "Prodotto n. %d"
+
+#: includes/functions/components/geotargeting.php:35
+msgid "Product page"
+msgstr "Pagina del prodotto"
+
+#: includes/functions/components/geotargeting.php:34
+msgid "Product search (Recommended)"
+msgstr "Ricerca prodotto (Consigliato)"
+
+#: src/ClickTracking/ListTable.php:225
+msgid "Product was removed from database."
+msgstr "Il prodotto è stato rimosso dal database."
+
+#: includes/admin/list-edit.php:96
+#: src/Admin/ComparisonTable/Table.php:234
+#: src/Admin/ProductsTable/Init.php:37
+#: src/Admin/ProductsTable/Init.php:55
+#: src/Admin/SiteHealth.php:73
+msgid "Products"
+msgstr "Prodotti"
+
+#: src/Admin/Welcome.php:164
+#: assets/block/dist/index.js:1
+msgid "Promote specific products with visually appealing and conversion optimized product boxes."
+msgstr "Promuovi prodotti specifici con scatole di prodotti visivamente accattivanti e ottimizzate per la conversione."
+
+#: includes/product-helper-functions.php:544
+msgid "Publisher: %s"
+msgstr "Editore: %s"
+
+#: includes/admin/product-edit.php:183
+#: src/Admin/Settings/Output.php:103
+#: templates/deprecated/bestseller_table.php:22
+#: templates/deprecated/box_table.php:21
+#: templates/table.php:25
+#: templates/table.php:52
+#: assets/block/dist/index.js:1
+msgid "Rating"
+msgstr "Voto"
+
+#: src/Admin/Welcome.php:207
+msgid "Read Beginners Guide"
+msgstr "Leggi la Guida per i Principianti"
+
+#: src/Admin/Welcome.php:213
+#: src/Admin/Welcome.php:216
+msgid "Read Documentation"
+msgstr "Leggi la Documentazione"
+
+#: src/API/Notifications.php:380
+msgid "Read More"
+msgstr "Leggi Di Più"
+
+#: includes/functions.php:189
+msgid "Recommend to"
+msgstr "Raccomandare a"
+
+#: src/Admin/Settings/API.php:319
+#: src/Admin/Settings/API.php:322
+msgid "Reconnect"
+msgstr "Ricollega"
+
+#: includes/functions/class.extended.php:105
+msgid "Red"
+msgstr "Rosso"
+
+#: src/ClickTracking/ListTable.php:409
+msgid "Referer URL"
+msgstr "URL di Riferimento"
+
+#: src/Admin/Settings/API.php:267
+msgid "Related links:"
+msgstr "Link Correlati:"
+
+#: includes/product-helper-functions.php:618
+msgid "Released on %s"
+msgstr "Ultime Novità"
+
+#: src/Admin/ComparisonTable/Table.php:73
+msgid "Remove featured image"
+msgstr "Rimuovere l'immagine in primo piano"
+
+#: src/Admin/ComparisonTable/Table.php:375
+msgid "Remove row"
+msgstr "Rimuovi riga"
+
+#: src/Admin/ProductsTable/ListTable.php:76
+#: src/Admin/ProductsTable/ListTable.php:270
+#: src/Admin/Tools/General.php:23
+msgid "Renew"
+msgstr "Rinnovare"
+
+#: includes/admin/functions.php:116
+msgid "Renew list"
+msgstr "Rinnovare l'elenco"
+
+#: includes/admin/functions.php:114
+msgid "Renew product"
+msgstr "Rinnovare il prodotto"
+
+#: src/Admin/MetaBox.php:78
+#: assets/block/dist/index.js:1
+msgid "Replacing the tracking id which will be used for affiliate links."
+msgstr "Sostituzione dell'ID di tracciamento che verrà utilizzato per i link di affiliazione."
+
+#: src/Admin/Settings/Output.php:324
+msgid "Responsive"
+msgstr "Reattivo"
+
+#: includes/admin/product-edit.php:173
+#: includes/class.template-functions.php:896
+#: includes/functions.php:190
+#: src/Admin/ComparisonTable/functions.php:284
+#: src/Admin/Settings/Output.php:403
+#: src/Admin/Settings/Output.php:414
+#: src/Admin/Settings/Output.php:420
+#: assets/block/dist/index.js:1
+msgid "Reviews"
+msgstr "Recensioni"
+
+#: src/Admin/Settings/Output.php:428
+msgid "Reviews label"
+msgstr "Recensioni"
+
+#: includes/class.template-functions.php:1009
+msgid "Reviews on Amazon"
+msgstr "Recensioni su Amazon"
+
+#: includes/functions/class.extended.php:120
+#: includes/functions/class.extended.php:195
+msgid "Rounded"
+msgstr "Arrotondato"
+
+#: src/Admin/ComparisonTable/Table.php:301
+msgid "Rows"
+msgstr "Righe"
+
+#: includes/product-helper-functions.php:569
+msgid "Running time: %d minutes"
+msgstr "Tiempo de ejecución: %d minuti"
+
+#: includes/admin/upgrades.php:407
+#: includes/class.aawp-functions.php:847
+#: includes/class.template-functions.php:346
+#: src/Admin/Settings/Output.php:491
+msgid "Sale"
+msgstr "Offerta"
+
+#: src/Admin/Settings/Output.php:508
+msgid "Sale label"
+msgstr "Etichetta di vendita"
+
+#: includes/admin/product-edit.php:193
+msgid "Salesrank"
+msgstr "Gamma di vendita"
+
+#: includes/functions.php:132
+msgid "Saudi Arabia"
+msgstr "Arabia Saudita"
+
+#: src/Admin/Tools.php:86
+#: src/Admin/Tools/ScheduledActions.php:62
+msgid "Scheduled Actions"
+msgstr "Azioni Programmate"
+
+#: src/Admin/ProductsTable/ListTable.php:352
+msgid "Search Product(s)"
+msgstr "Cerca Prodotto/i"
+
+#: src/Admin/ComparisonTable/Table.php:68
+msgid "Search Table"
+msgstr "Ricerca la tabella"
+
+#: src/Admin/ComparisonTable/Table.php:639
+msgid "Search for product(s)"
+msgstr "Cerca prodotto/i"
+
+#: src/Admin/ComparisonTable/functions.php:240
+msgid "Search products"
+msgstr "Cerca prodotti"
+
+#: includes/functions/widgets/class.widget-bestseller.php:102
+#: includes/functions/widgets/class.widget-new-releases.php:102
+msgid "Search term:"
+msgstr "Termine di ricerca:"
+
+#: src/Admin/Flyout.php:53
+msgid "See Quick Links"
+msgstr "Vedere i Link Rapidi"
+
+#: src/Admin/Welcome.php:186
+msgid "See all powerful Features of AAWP"
+msgstr "Scopri tutte le potenti funzionalità di AAWP"
+
+#: src/Admin/Welcome.php:152
+#: src/Admin/Welcome.php:165
+#: src/Admin/Welcome.php:171
+#: src/Admin/Welcome.php:177
+msgid "See how it works"
+msgstr "Scopri come funziona"
+
+#: src/ClickTracking/Init.php:695
+msgid "Select Chart Type"
+msgstr "Seleziona il Tipo di Grafico"
+
+#: src/Admin/ComparisonTable/Table.php:612
+msgid "Select color..."
+msgstr "Seleziona colore..."
+
+#: src/ClickTracking/Init.php:584
+msgid "Select filter"
+msgstr "Seleziona filtro"
+
+#: src/ClickTracking/Init.php:565
+msgid "Select group"
+msgstr "Seleziona gruppo"
+
+#: src/Admin/ComparisonTable/Table.php:499
+msgid "Select in order to overwrite..."
+msgstr "Seleziona per sovrascrivere..."
+
+#: src/ClickTracking/ListTable.php:521
+msgid "Select timespan"
+msgstr "Seleziona l'intervallo di tempo"
+
+#: src/Admin/ComparisonTable/Table.php:72
+msgid "Set featured image"
+msgstr "Imposta l'immagine in primo piano"
+
+#: includes/admin/plugins.php:23
+#: src/ActivityLogs/ListTable.php:328
+#: src/Admin/Settings.php:53
+#: src/Admin/Settings.php:103
+#: src/ClickTracking/Init.php:102
+#: src/Elementor/Widget.php:115
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: src/ActivityLogs/Settings.php:157
+#: src/ClickTracking/Settings.php:186
+msgid "Settings Saved."
+msgstr "Impostazioni Salvate."
+
+#: src/Admin/Settings.php:108
+msgid "Settings Updated!"
+msgstr "Impostazioni Aggiornate!"
+
+#: src/Admin/Settings.php:111
+msgid "Settings updated."
+msgstr "Impostazioni aggiornate."
+
+#: includes/functions/class.extended.php:127
+#: includes/functions/class.extended.php:202
+msgid "Shadow"
+msgstr "Ombra"
+
+#: src/Admin/Settings/General.php:496
+msgid ""
+"Sharing telemetry data will help us better understand how our software is being used and identify areas for "
+"improvement. Please note that all data collected is anonymous and will not include any personal information. More "
+"details can be found"
+msgstr ""
+"La condivisione dei dati di telemetria ci aiuterà a capire meglio come viene utilizzato il nostro software e a "
+"identificare le aree di miglioramento. Si prega di notare che tutti i dati raccolti sono anonimi e non includeranno "
+"alcuna informazione personale. Maggiori dettagli possono essere trovati"
+
+#: src/Admin/ComparisonTable/functions.php:289
+#: src/Admin/ComparisonTable/Table.php:148
+#: src/Admin/ComparisonTable/Table.php:679
+#: src/Admin/Settings/General.php:71
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#: src/ShortenLinks/Settings.php:47
+msgid "Shortened (Amzn.to)"
+msgstr "Accorciato (Amzn.to)"
+
+#: src/Admin/ComparisonTable/functions.php:261
+msgid "Show"
+msgstr "Mostra"
+
+#: src/Admin/ComparisonTable/Table.php:425
+msgid "Show/hide product"
+msgstr "Mostra/nascondi prodotto"
+
+#: src/Admin/ComparisonTable/Table.php:312
+msgid "Show/hide row"
+msgstr "Mostra/nascondi riga"
+
+#: includes/functions/class.extended.php:295
+msgid "Show Prime logo"
+msgstr "Visualizza il logo Prime"
+
+#: includes/functions/class.extended.php:296
+msgid "Show Prime logo and link to Amazon Prime"
+msgstr "Visualizza il logo Prime e il link ad Amazon Prime"
+
+#: src/Admin/Settings/General.php:209
+msgid "Show Products anyway"
+msgstr "Mostra comunque i Prodotti"
+
+#: includes/admin/product-edit.php:204
+msgid "Show attributes"
+msgstr "Mostra attributi"
+
+#: src/Admin/Settings/General.php:506
+msgid "Show credits after each single product or list."
+msgstr "Mostra crediti dopo ogni prodotto o lista."
+
+#: src/Admin/Settings/General.php:507
+msgid "Show credits once at the bottom of the page."
+msgstr "Mostra crediti una volta a fondo pagina."
+
+#: includes/helper.php:508
+msgid "Show debug information"
+msgstr "Mostra le informazioni di debug"
+
+#: src/Admin/Settings/Output.php:337
+msgid "Show description"
+msgstr "Descrizione"
+
+#: src/Admin/Settings/General.php:421
+msgid "Show disclaimer after each single product or list"
+msgstr "Mostra il disclaimer dopo ogni singolo prodotto o lista"
+
+#: src/Admin/Settings/General.php:422
+msgid "Show disclaimer once at the bottom of the page"
+msgstr "Mostra il disclaimer una volta a fondo pagina"
+
+#: src/Admin/Settings/General.php:388
+msgid "Show info text within each single product box"
+msgstr "Mostra testo informativo in ogni box di prodotto"
+
+#: src/Admin/ComparisonTable/Table.php:462
+msgid "Show more options"
+msgstr "Mostra più opzioni"
+
+#: src/Admin/ComparisonTable/functions.php:264
+msgid "Show on mobile devices only"
+msgstr "Mostra solo su dispositivi mobili"
+
+#: src/Admin/Settings/General.php:210
+msgid "Show product without price"
+msgstr "Mostra prodotto senza prezzo"
+
+#: src/Admin/Settings/Output.php:418
+msgid "Show total amount"
+msgstr "Mostra valore totale"
+
+#: includes/admin/product-edit.php:66
+msgid "Showing data for the following store"
+msgstr "Visualizzazione dei dati per il seguente negozio"
+
+#: includes/functions.php:133
+msgid "Singapore"
+msgstr "Singapore"
+
+#: src/Admin/Settings/Output.php:380
+msgid "Size:"
+msgstr "Dimensione:"
+
+#: includes/functions/widgets/functions.php:63
+#: src/Admin/Settings/Output.php:251
+#: src/Admin/Settings/Output.php:375
+#: assets/block/dist/index.js:1
+msgid "Small"
+msgstr "Piccola"
+
+#: includes/functions.php:627
+#: includes/functions.php:631
+msgid "Some of the input parameter relating to request are invalid or missing."
+msgstr "Alcuni dei parametri di input relativi alla richiesta non sono validi o mancano."
+
+#: includes/product-helper-functions.php:965
+msgid "Sorry, this file type is not permitted for security reasons."
+msgstr "Siamo spiacenti, questo tipo di file non è consentito per motivi di sicurezza."
+
+#: src/ClickTracking/Init.php:625
+#: src/ClickTracking/ListTable.php:408
+msgid "Source"
+msgstr "Fonte"
+
+#: includes/functions.php:134
+msgid "Spain"
+msgstr "Spagna"
+
+#: includes/functions/components/customizations.php:51
+#: includes/functions/components/customizations.php:64
+#: includes/functions/components/customizations.php:113
+msgid "Special: WAYL"
+msgstr "Speciale: WAYL"
+
+#: src/Admin/Settings/General.php:221
+msgid "Specify how to handle products that are no longer available on Amazon."
+msgstr "Specifica come gestire i prodotti che non sono più disponibili su Amazon."
+
+#: includes/functions/class.bestseller.php:93
+#: includes/functions/class.bestseller.php:97
+#: includes/functions/class.box.php:92
+#: includes/functions/class.box.php:96
+#: includes/functions/class.extended.php:178
+#: includes/functions/class.new-releases.php:90
+#: includes/functions/class.new-releases.php:94
+#: includes/functions/components/customizations.php:106
+#: includes/functions/widgets/functions.php:47
+#: includes/functions/widgets/functions.php:62
+#: src/Admin/ComparisonTable/Settings.php:84
+#: src/Admin/ComparisonTable/Settings.php:88
+#: src/Admin/ComparisonTable/Table.php:283
+#: src/Admin/Settings/General.php:303
+#: src/Admin/Settings/Output.php:269
+#: src/Admin/Settings/Output.php:456
+#: src/Admin/Settings/Output.php:565
+msgid "Standard"
+msgstr "Standard"
+
+#: src/Admin/ClassicEditor.php:270
+#: src/Admin/ComparisonTable/functions.php:283
+#: src/Admin/Settings/Output.php:371
+#: src/Elementor/Widget.php:220
+#: assets/block/dist/index.js:1
+msgid "Star Rating"
+msgstr "Stelle di valutazione"
+
+#: src/ActivityLogs/ListTable.php:373
+#: src/ActivityLogs/ListTable.php:376
+#: src/ActivityLogs/ListTable.php:378
+#: src/ClickTracking/Export.php:67
+#: src/ClickTracking/Export.php:68
+#: src/ClickTracking/ListTable.php:493
+#: src/ClickTracking/ListTable.php:496
+#: src/ClickTracking/ListTable.php:498
+msgid "Start date"
+msgstr "Data di inizio"
+
+#: includes/admin/list-edit.php:59
+#: includes/admin/product-edit.php:98
+#: includes/admin/product-overview.php:34
+#: src/Admin/Settings/AAWP_API.php:83
+#: src/Admin/Settings/API.php:75
+msgid "Status"
+msgstr "Stato"
+
+#: includes/admin/list-edit.php:65
+#: includes/functions/components/stores.php:40
+msgid "Store"
+msgstr "Negozio"
+
+#: includes/functions/class.extended.php:183
+#: src/Admin/Settings/Output.php:571
+msgid "Style"
+msgstr "Stile"
+
+#: includes/functions/components/customizations.php:118
+#: includes/functions/widgets/class.widget-bestseller.php:112
+#: includes/functions/widgets/class.widget-box.php:104
+#: includes/functions/widgets/class.widget-new-releases.php:114
+msgid "Style:"
+msgstr "Stile:"
+
+#: includes/functions/components/customizations.php:107
+msgid "Style 2"
+msgstr "Stile 2"
+
+#: includes/functions/components/customizations.php:108
+msgid "Style 3"
+msgstr "Stile 3"
+
+#: includes/functions/components/customizations.php:109
+msgid "Style 4"
+msgstr "Stile 4"
+
+#: includes/functions/components/customizations.php:110
+msgid "Style 5"
+msgstr "Stile 5"
+
+#: includes/functions/components/customizations.php:111
+msgid "Style 6"
+msgstr "Stile 6"
+
+#: includes/functions/components/customizations.php:112
+msgid "Style 7"
+msgstr "Stile 7"
+
+#: includes/functions/class.bestseller.php:108
+#: includes/functions/class.box.php:105
+#: includes/functions/class.new-releases.php:105
+msgid "Styles"
+msgstr "Stili"
+
+#: includes/admin/hooks.php:38
+msgid ""
+"Substantial updates for the Amazon Affiliate plugin require an <a href=\"%s\">automated upgrade</a> of the plugin "
+"database in order to continue working."
+msgstr ""
+"Aggiornamenti importanti dal plugin Amazon Affiliate richiedono un <a href=\"%s\">aggiornamento automatico</a> del "
+"database del plugin per continuare a funzionare."
+
+#: includes/functions.php:135
+msgid "Sweden"
+msgstr "Svezia"
+
+#: src/ActivityLogs/ListTable.php:210
+msgid "System"
+msgstr "Sistema"
+
+#: includes/functions/components/templating.php:30
+#: src/Admin/AdvancedAds/Ad.php:189
+#: src/Admin/ComparisonTable/Table.php:56
+#: src/Admin/ComparisonTable/Table.php:79
+#: src/Elementor/Widget.php:195
+#: assets/block/dist/index.js:1
+msgid "Table"
+msgstr "Tabella"
+
+#: src/Admin/ComparisonTable/Table.php:57
+msgid "Table Archives"
+msgstr "Archivi delle Tabelle"
+
+#: src/Admin/ComparisonTable/Table.php:58
+msgid "Table Attributes"
+msgstr "Attributi della Tabella"
+
+#: src/Admin/ComparisonTable/Settings.php:19
+#: src/Admin/ComparisonTable/Settings.php:64
+msgid "Table Builder"
+msgstr "Costruttore di Tabelle"
+
+#: src/Admin/ComparisonTable/DuplicateTable.php:153
+msgid "Table Duplicated."
+msgstr "Tabella Duplicata."
+
+#: src/Admin/ComparisonTable/Table.php:80
+msgid "Table Post Type"
+msgstr "Tipo di Post della Tabella"
+
+#: src/Admin/ComparisonTable/ShortcodeHandler.php:131
+msgid "Table could not be displayed."
+msgstr "Impossibile visualizzare la tabella."
+
+#: src/Admin/ComparisonTable/ShortcodeHandler.php:54
+msgid "Table setup not completed."
+msgstr "Configurazione della tabella non completata."
+
+#: src/Admin/ComparisonTable/Table.php:55
+#: src/Admin/ComparisonTable/Table.php:116
+msgid "Tables"
+msgstr "Tabelle"
+
+#: src/ClickTracking/ListTable.php:407
+#: assets/block/dist/index.js:1
+msgid "Target"
+msgstr "Obiettivo"
+
+#: src/Admin/Settings/General.php:167
+msgid "Telemetry Data"
+msgstr "Dati di Telemetria"
+
+#: src/Admin/AdvancedAds/Ad.php:181
+#: src/Elementor/Widget.php:204
+#: assets/block/dist/index.js:1
+msgid "Template"
+msgstr "Modello"
+
+#: includes/functions/widgets/class.widget-bestseller.php:120
+#: includes/functions/widgets/class.widget-box.php:112
+#: includes/functions/widgets/class.widget-new-releases.php:122
+msgid "Template:"
+msgstr "Tema:"
+
+#: includes/functions/components/templating.php:46
+msgid "Template name"
+msgstr "Nome del tema"
+
+#: includes/class.template-functions.php:137
+msgid "Template not found."
+msgstr "Tema non trovato."
+
+#: includes/functions/class.bestseller.php:104
+#: includes/functions/class.box.php:101
+#: includes/functions/class.new-releases.php:101
+msgid "Templates"
+msgstr "Temi"
+
+#: includes/functions/components/customizations.php:141
+msgid "The <strong>WAYL</strong> style is based on the <a href=\"%s\" target=\"_blank\">Wurst App Your Life</a>."
+msgstr "Lo stile <strong>WAYL</strong> è basato su <a href=\"%s\" target=\"_blank\">Wurst App Your Life</a>."
+
+#: src/Admin/ComparisonTable/Table.php:644
+msgid "The ASIN you enter must contain at least 10 digits."
+msgstr "L'ASIN che inserisci deve contenere almeno 10 cifre."
+
+#: includes/functions.php:595
+#: includes/functions.php:599
+msgid ""
+"The Access Key is not enabled for accessing the Product Advertising API in general or this specific version only. "
+"Please migrate your credentials."
+msgstr ""
+"La Chiave di Accesso non è abilitata per accedere all'API per la Pubblicità dei Prodotti in generale o solo a questa "
+"versione specifica. Si prega di migrare le proprie credenziali."
+
+#: includes/functions.php:639
+msgid "The Access Key or security token included in the request is invalid."
+msgstr "La Chiave di Accesso o il token di sicurezza inclusi nella richiesta non sono validi."
+
+#: src/Admin/Welcome.php:141
+msgid "The Highlights of AAWP"
+msgstr "I Punti salienti di AAWP"
+
+#: C:/laragon/www/dev/wp-content/plugins/aawp/aawp.php
+#. Description of the plugin
+msgid "The best WordPress plugin for Amazon Affiliates."
+msgstr "Il miglior plugin per WordPress per gli Affiliati Amazon."
+
+#: includes/admin/hooks.php:72
+msgid ""
+"The database tables of our plugin had to be completely emptied and recreated. This means that all products and lists "
+"have to be fetched from the API again. The loading time of your website may increase at the beginning."
+msgstr ""
+"Le tabelle del database del nostro plugin dovevano essere completamente svuotate e ricreate. Ciò significa che tutti i "
+"prodotti e gli elenchi devono essere recuperati nuovamente dall'API. Il tempo di caricamento del tuo sito web potrebbe "
+"aumentare all'inizio."
+
+#: includes/admin/functions.php:176
+msgid "The following placeholder(s) can be used: <strong>%1$s</strong>"
+msgstr "È possibile utilizzare i seguenti segnaposti: <strong>%1$s</strong>"
+
+#: includes/functions/widgets/class.widget-new-releases.php:111
+msgid "The maximum amount of items for this type is 10."
+msgstr "Il numero massimo di elementi di questo tipo è 10."
+
+#: includes/functions.php:635
+msgid "The operation requested is invalid. Please verify that the operation name is typed correctly."
+msgstr ""
+"L'operazione richiesta non è valida. Si prega di verificare che il nome dell'operazione sia stato digitato "
+"correttamente."
+
+#: includes/functions.php:611
+msgid "The partner tag is not mapped to a valid associate store with your access key. Please visit associates central."
+msgstr ""
+"Il tag partner non è associato a un negozio associato valido con la tua chiave di accesso. Si prega di visitare il "
+"centro associati."
+
+#: src/Admin/Settings/General.php:249
+msgid ""
+"The plugin automatically takes care that old and thus no longer needed products and lists are regularly removed from "
+"the database. This function helps to reduce the load on your database and also ensures that the Amazon API's request "
+"limits are not exceeded."
+msgstr ""
+"Il plugin si occupa automaticamente che i prodotti e gli elenchi vecchi e quindi non più necessari vengano rimossi "
+"regolarmente dal database. Questa funzione aiuta a ridurre il carico sul database e garantisce anche che i limiti di "
+"richiesta dell'API Amazon non vengano superati."
+
+#: includes/functions.php:615
+msgid "The request has not been correctly signed."
+msgstr "La richiesta non è stata firmata correttamente."
+
+#: includes/functions.php:623
+msgid ""
+"The request is past expiry date or the request date (either with 15 minute padding), or the request date occurs more "
+"than 15 minutes in the future."
+msgstr ""
+"La richiesta è passata la data di scadenza o la data della richiesta (con una spaziatura di 15 minuti) oppure la data "
+"della richiesta si verifica più di 15 minuti nel futuro."
+
+#: includes/functions.php:607
+msgid "The request signature did not include all of the required components."
+msgstr "La firma della richiesta non includeva tutti i componenti richiesti."
+
+#: includes/functions.php:619
+msgid ""
+"The request was denied due to request throttling. Please verify the number of requests made per second to the Amazon "
+"Product Advertising API."
+msgstr ""
+"La richiesta è stata rifiutata a causa della limitazione delle richieste. Si prega di verificare il numero di richieste "
+"effettuate al secondo all'Amazon Product Advertising API."
+
+#: src/Admin/Settings/General.php:117
+msgid "Theme Support: Shortcodes"
+msgstr "Supporto del tema: Shortcodes"
+
+#: src/Admin/ComparisonTable/Table.php:625
+msgid "There are no products added yet."
+msgstr "Non ci sono ancora prodotti aggiunti."
+
+#: src/Admin/ComparisonTable/Table.php:385
+msgid "There are no rows added yet."
+msgstr "Non ci sono ancora righe aggiunte."
+
+#: src/Admin/Settings/Output.php:293
+msgid "There might be only a lower amount of description items available."
+msgstr "Potrebbero esserci un numero minore di descrizioni degli elementi disponibili."
+
+#: includes/class.aawp-functions.php:1169
+msgid "This feature is only available in the <a href=\"%s\" target=\"_blank\">extended version</a>."
+msgstr "Questa funzionalità è disponibile solo nella <a href=\"%s\" target=\"_blank\">versione estesa</a>."
+
+#: src/ClickTracking/ListTable.php:531
+msgid "This month"
+msgstr "Questo mese"
+
+#: includes/admin/hooks.php:68
+msgid "This plugin update brings support for the new Amazon Product Advertising API v5. This change has the following effects:"
+msgstr ""
+"Questo aggiornamento del plugin supporta la nuova API Amazon Product Advertising v5. Questa modifica ha i seguenti "
+"effetti:"
+
+#: src/Admin/Settings/Output.php:229
+msgid "This way Amazon will not receive the IP addresses of your visitors, as they would, when you embed images directly."
+msgstr ""
+"In questo modo Amazon non riceverà gli indirizzi IP dei tuoi visitatori, come farebbero, quando incorpori direttamente "
+"le immagini."
+
+#: src/ClickTracking/ListTable.php:533
+msgid "This year"
+msgstr "Quest'anno"
+
+#: src/Admin/ClassicEditor.php:269
+#: src/Admin/ComparisonTable/functions.php:280
+#: src/Admin/Settings/Output.php:85
+#: src/Elementor/Widget.php:219
+#: assets/block/dist/index.js:1
+msgid "Thumbnail"
+msgstr "Miniatura"
+
+#: src/ActivityLogs/ListTable.php:298
+msgid "Timestamp"
+msgstr "Marca temporale"
+
+#: includes/admin/product-edit.php:134
+#: includes/functions/deprecated/class.widget.php:79
+#: includes/functions/widgets/class.widget-bestseller.php:83
+#: includes/functions/widgets/class.widget-box.php:80
+#: includes/functions/widgets/class.widget-new-releases.php:83
+#: src/Admin/ClassicEditor.php:267
+#: src/Admin/ComparisonTable/functions.php:279
+#: src/Admin/ProductsTable/ListTable.php:217
+#: src/Admin/ProductsTable/ListTable.php:590
+#: src/Admin/Settings/Output.php:76
+#: src/ClickTracking/ListTable.php:405
+#: src/Elementor/Widget.php:217
+#: assets/block/dist/index.js:1
+msgid "Title"
+msgstr "Titolo"
+
+#: includes/functions/deprecated/class.widget.php:91
+#: includes/functions/widgets/class.widget-bestseller.php:98
+#: includes/functions/widgets/class.widget-box.php:94
+#: includes/functions/widgets/class.widget-new-releases.php:98
+msgid "Title:"
+msgstr "Titolo:"
+
+#: includes/functions/components/geotargeting.php:44
+msgid ""
+"To determine the country of origin, the current IP address of your page visitor will be analyzed through a third party "
+"service. The activation and use of the geo-targeting function is voluntary and is the responsibility of the site "
+"administrator."
+msgstr ""
+"Per determinare il paese di origine, l'attuale indirizzo IP del visitatore della pagina verrà analizzato tramite un "
+"servizio di terze parti. L'attivazione e l'uso della funzione di targeting geografico sono volontari e sono "
+"responsabilità dell'amministratore del sito."
+
+#: src/ClickTracking/ListTable.php:527
+msgid "Today"
+msgstr "Oggi"
+
+#: src/Admin/Tools.php:52
+#: src/Admin/Tools.php:101
+msgid "Tools"
+msgstr "Strumenti"
+
+#: src/ClickTracking/Init.php:207
+msgid "Total Clicks"
+msgstr "Clic Totali"
+
+#: src/Admin/Settings/Output.php:485
+msgid "Total amount (incl. Currency)"
+msgstr "Importo totale (incl. Valuta)"
+
+#: includes/functions/components/stores.php:41
+#: src/Admin/MetaBox.php:75
+#: src/Admin/Settings/AAWP_API.php:114
+#: src/Admin/Settings/API.php:111
+#: src/ClickTracking/Export.php:47
+#: src/ClickTracking/Init.php:626
+#: assets/block/dist/index.js:1
+msgid "Tracking ID"
+msgstr "ID di Tracciamento"
+
+#: includes/functions/class.extended.php:325
+msgid "Tracking enabled and using ASIN (Article Number) as label"
+msgstr "Tracciamento abilitato usando il codice ASIN (Numero Articolo) come etichetta."
+
+#: includes/functions/class.extended.php:326
+msgid "Tracking enabled and using product title as label"
+msgstr "Tracciamento abilitato e utilizzo del titolo del prodotto come etichetta"
+
+#: src/Admin/Settings/API.php:199
+msgid "Tracking id is missing."
+msgstr "ID di tracciamento mancante."
+
+#: includes/functions.php:136
+msgid "Turkey"
+msgstr "Turchia"
+
+#: includes/admin/list-edit.php:71
+#: includes/admin/list-overview.php:33
+#: src/ClickTracking/ListTable.php:406
+msgid "Type"
+msgstr "Tipo"
+
+#: includes/functions/deprecated/class.widget.php:95
+msgid "Type:"
+msgstr "Tipo:"
+
+#: includes/functions.php:137
+msgid "UK"
+msgstr "REGNO UNITO"
+
+#: src/Admin/ProductsTable/ListTable.php:218
+msgid "URL"
+msgstr "URL"
+
+#: includes/admin/product-edit.php:122
+msgid "URLs"
+msgstr "URL"
+
+#: includes/functions.php:138
+msgid "US"
+msgstr "U.S.A."
+
+#: includes/product-helper-functions.php:975
+#. translators: %s: directory path
+msgid "Unable to create directory %s. Is its parent directory writable by the server?"
+msgstr "Impossibile creare la directory %s. La directory principale è scrivibile dal server?"
+
+#: includes/functions.php:647
+msgid "Undefined error."
+msgstr "Errore non definito."
+
+#: includes/admin/hooks.php:73
+msgid ""
+"Unfortunately, some functions may no longer be available or work different now. This means that you may have to adjust "
+"existing shortcodes."
+msgstr ""
+"Sfortunatamente, alcune funzioni potrebbero non essere più disponibili o funzionare in modo diverso ora. Ciò significa "
+"che potrebbe essere necessario modificare gli shortcode esistenti."
+
+#: includes/functions.php:139
+msgid "United Arab Emirates"
+msgstr "Emirati Arabi Uniti"
+
+#: src/Admin/Settings/Output.php:177
+#: src/Admin/Settings/Output.php:300
+#: src/Admin/Settings/Output.php:351
+msgid "Unlimited"
+msgstr "Senza limiti"
+
+#: src/Admin/ComparisonTable/Table.php:65
+msgid "Update Table"
+msgstr "Aggiorna Tabella"
+
+#: src/Admin/ProductsTable/ListTable.php:226
+msgid "Updated At"
+msgstr "Aggiornato Alle"
+
+#: src/Admin/ComparisonTable/Table.php:76
+msgid "Uploaded to this table"
+msgstr "Caricato su questa tabella"
+
+#: src/Admin/ComparisonTable/Table.php:74
+msgid "Use as featured image"
+msgstr "Usa come immagine in primo piano"
+
+#: src/Admin/Settings/Output.php:195
+msgid ""
+"Use this field to show additional content at the end of <u>every</u> product title: e.g. <code>*</code> in order to "
+"refer to a footnote."
+msgstr ""
+"Usa questo campo per mostrare del contenuto aggiuntivo alla fine di <u>ogni</u> nome prodotto: ad es. <code>*</code> "
+"per far riferimento a una nota."
+
+#: src/ActivityLogs/ListTable.php:299
+msgid "User"
+msgstr "Utente"
+
+#: includes/functions/class.fields.php:325
+msgid "Value \"%1$s\" is not supported."
+msgstr "Il valore \"%1$s\" non è supportato."
+
+#: includes/functions/class.fields.php:161
+msgid "Value missing."
+msgstr "Valore mancante."
+
+#: src/Admin/AdvancedAds/Ad.php:187
+#: src/Elementor/Widget.php:193
+#: assets/block/dist/index.js:1
+msgid "Vertical"
+msgstr "Verticale"
+
+#: src/Admin/ComparisonTable/Table.php:66
+msgid "View Table"
+msgstr "Visualizza Tabella"
+
+#: src/Admin/ComparisonTable/Table.php:67
+msgid "View Tables"
+msgstr "Visualizza le Tabelle"
+
+#: src/Admin/ProductsTable/ListTable.php:158
+msgid "View on Amazon"
+msgstr "Visualizza su Amazon"
+
+#: includes/admin/hooks.php:76
+msgid "We have collected everything worth knowing for you <a href=\"%s\" target=\"_blank\">here</a>."
+msgstr "Abbiamo raccolto tutto ciò che vale la pena sapere per te <a href=\"%s\" target=\"_blank\">qui</a>."
+
+#: src/Admin/Welcome.php:221
+msgid ""
+"We know that sometimes it can be overwhelming to learn a new subject. That's why we want to make it as easy as possible "
+"for you to get started."
+msgstr ""
+"Sappiamo che a volte può essere difficile imparare una nuova materia. Ecco perché vogliamo renderti il più semplice "
+"possibile iniziare."
+
+#: src/Admin/AdvancedAds/Ad.php:190
+#: src/Elementor/Widget.php:196
+#: assets/block/dist/index.js:1
+msgid "Widget"
+msgstr "Widget"
+
+#: src/Admin/AdvancedAds/Ad.php:192
+#: src/Elementor/Widget.php:198
+#: assets/block/dist/index.js:1
+msgid "Widget Small"
+msgstr "Widget Piccolo"
+
+#: src/Admin/AdvancedAds/Ad.php:191
+#: src/Elementor/Widget.php:197
+#: assets/block/dist/index.js:1
+msgid "Widget Vertical"
+msgstr "Widget Verticale"
+
+#: includes/functions.php:188
+msgid "Wishlist"
+msgstr "Lista dei desideri"
+
+#: src/Admin/Settings/AAWP_API.php:333
+#: src/Admin/Settings/API.php:438
+msgid "Without the tracking id, conversions cannot be assigned to your affiliate account."
+msgstr "Senza il tracking id, le conversioni non possono essere assegnate al tuo account di affiliato."
+
+#: includes/functions/class.extended.php:107
+msgid "Yellow"
+msgstr "Giallo"
+
+#: src/Admin/ComparisonTable/Table.php:530
+msgid "Yes"
+msgstr "Sì"
+
+#: src/API/Notifications.php:391
+msgid "Yes, I would like to help &hearts;"
+msgstr "Sì, vorrei aiutare ♥"
+
+#: src/Admin/ComparisonTable/functions.php:287
+msgid "Yes/No"
+msgstr "Sì/No"
+
+#: src/ClickTracking/ListTable.php:528
+msgid "Yesterday"
+msgstr "Ieri"
+
+#: src/Admin/Welcome.php:222
+msgid ""
+"You'll find many resources in our knowledge base, and if your questions can't be answered there, we have a friendly and "
+"dedicated support team that you can communicate with directly. Do not hesitate! We are always here for you and happy to "
+"help you with your affiliate website!"
+msgstr ""
+"Troverai molte risorse nella nostra knowledge base e, se non è possibile rispondere alle tue domande, abbiamo un team "
+"di supporto amichevole e dedicato con cui puoi comunicare direttamente. Non esitate! Siamo sempre qui per te e saremo "
+"lieti di aiutarti con il tuo sito web affiliato!"
+
+#: src/Admin/Settings.php:95
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Non hai permessi sufficienti per accedere a questa pagina."
+
+#: src/Admin/Welcome.php:195
+msgid "You have problems or questions? Contact us! We are always happy to help!"
+msgstr "Hai problemi o domande? Contattaci! Siamo sempre felici di aiutare!"
+
+#: includes/functions.php:603
+msgid "Your access key is not mapped to primary of approved associate store. Please visit associate central."
+msgstr ""
+"La tua chiave di accesso non è mappata al negozio principale del negozio associato approvato. Si prega di visitare la "
+"sezione centrale degli associati."
+
+#: src/Admin/Settings/AAWP_API.php:333
+#: src/Admin/Settings/API.php:438
+msgid "Your tracking id should look similar to this: <strong>aawp-21</strong> (might differ depending on the country)."
+msgstr ""
+"Il tuo ID di tracciamento dovrebbe essere simile a questo: <strong>aawp-21</strong> (potrebbe variare a seconda del "
+"Paese)."
+
+#: src/Plugin.php:134
+#. translators: %1$s - PHP Version Number.
+msgid ""
+"Your version of PHP is below the minimum version of PHP required by our plugin. Please contact your hosting company and "
+"request that your version will be upgraded to %1$s or later."
+msgstr ""
+"La tua versione di PHP è inferiore alla versione minima di PHP richiesta dal nostro plugin. Contatta la tua società di "
+"hosting e richiedi che la tua versione venga aggiornata a %1$s o successiva."
+
+#: includes/functions/class.extended.php:345
+msgid "built-in click tracking"
+msgstr "tracciamento dei clic incorporato"
+
+#: includes/functions/widgets/class.widget-box.php:99
+msgid "e.g. B00NGOD2OI or 3551559007"
+msgstr "ad es. B00NGOD2OI o 3551559007"
+
+#: src/API/Notifications.php:539
+msgid "here"
+msgstr "qui"
+
+#: src/Admin/Settings/General.php:497
+msgid "here."
+msgstr "qui."
+
+#: src/Admin/Settings/General.php:425
+msgid "https://affiliate-program.amazon.com/gp/advertising/api/detail/agreement.html"
+msgstr "https://affiliate-program.amazon.com/gp/advertising/api/detail/agreement.html"
+
+#: C:/laragon/www/dev/wp-content/plugins/aawp/aawp.php
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+msgid "https://getaawp.com"
+msgstr "https://getaawp.com"
+
+#: src/Admin/ComparisonTable/Table.php:637
+msgid "or"
+msgstr "o"
+
+#: includes/product-helper-functions.php:504
+msgid "%d Page"
+msgid_plural "%d Pages"
+msgstr[0] "%d Pagina"
+msgstr[1] "%d Pagine"
+
+#: src/Admin/ProductsTable/ListTable.php:501
+#. translators: %s Product IDs.
+msgid "<code>%1$d</code> product with ID <code>#%2$s</code> deleted via products listtable bulk action."
+msgid_plural "<code>%1$d</code> products with IDs <code>#%2$s</code> deleted via products listtable bulk action."
+msgstr[0] "<code>%1$d</code> prodotto con ID <code>#%2$s</code> eliminato tramite un'azione collettiva nell'elenco dei prodotti."
+msgstr[1] "<code>%1$d</code> prodotti con ID <code>#%2$s</code> eliminati tramite un'azione collettiva nell'elenco dei prodotti."
+
+#: src/Admin/ProductsTable/ListTable.php:519
+#. translators: %s Product IDs.
+msgid "<code>%1$d</code> product with ID <code>#%2$s</code> renewed via products listtable bulk action."
+msgid_plural "<code>%1$d</code> products with IDs <code>#%2$s</code> renewed via products listtable bulk action."
+msgstr[0] "<code>%1$d</code> prodotto con ID <code>#%2$s</code> rinnovato tramite un'azione colletiva nell'elenco dei prodotti."
+msgstr[1] "<code>%1$d</code> prodotti con ID <code>#%2$s</code> rinnovati tramite un'azione colletiva nell'elenco dei prodotti."
+
+#: src/Admin/ProductsTable/ListTable.php:615
+#. translators: %1$s Product Count, %2$s - Action.
+msgid "<code>%1$s</code> Product %2$s. "
+msgid_plural "<code>%1$s</code> Products %2$s. "
+msgstr[0] "<code>%1$s</code> Prodotto %2$s."
+msgstr[1] "<code>%1$s</code> Prodotti %2$s. "
+
+#: includes/class.cache-handler.php:233
+msgid "<code>%d</code> cached product renewed via API."
+msgid_plural "<code>%d</code> cached products renewed via API."
+msgstr[0] "<code>%d</code> prodotto in cache rinnovato tramite API."
+msgstr[1] "<code>%d</code> prodotti in cache rinnovati tramite API."
+
+#: includes/class.aawp-functions.php:648
+msgid "Fetched product with ASIN <code>%s</code> from the API."
+msgid_plural "Fetched products with ASIN <code>%s</code> from the API."
+msgstr[0] "Prodotto recuperato con ASIN <code>%s</code> dall'API."
+msgstr[1] "Prodotti recuperati con ASIN <code>%s</code> dall'API."
+
+#: includes/product-helper-functions.php:418
+msgid " (Actor)"
+msgid_plural " (Actors)"
+msgstr[0] "(Attore)"
+msgstr[1] " (Attori)"
+
+#: includes/product-helper-functions.php:432
+msgid " (Author)"
+msgid_plural " (Authors)"
+msgstr[0] "(Autore)"
+msgstr[1] " (Autori)"
+
+#: includes/product-helper-functions.php:423
+msgid " (Director)"
+msgid_plural " (Directors)"
+msgstr[0] "(Direttore)"
+msgstr[1] " (Direttori)"
+
+#: includes/product-helper-functions.php:435
+msgid " (Narrator)"
+msgid_plural " (Narrators)"
+msgstr[0] "(Narratore)"
+msgstr[1] " (Narratori)"
+
+#: includes/product-helper-functions.php:473
+msgid " (Playback Language)"
+msgid_plural " (Playback Languages)"
+msgstr[0] "(Lingua di Riproduzione)"
+msgstr[1] " (Lingue di Riproduzione)"
+
+#: includes/product-helper-functions.php:429
+msgid " (Producer)"
+msgid_plural " (Producers)"
+msgstr[0] "Prodotto"
+msgstr[1] "Prodotto"
+
+#: includes/product-helper-functions.php:479
+msgid " (Publication Language)"
+msgid_plural " (Publication Languages)"
+msgstr[0] "(Lingua di Pubblicazione)"
+msgstr[1] " (Lingue di Pubblicazione)"
+
+#: includes/product-helper-functions.php:476
+msgid " (Subtitle)"
+msgid_plural " (Subtitles)"
+msgstr[0] "(Sottotitolo)"
+msgstr[1] " (Sottotitoli)"
+
+#: includes/product-helper-functions.php:426
+msgid " (Writer)"
+msgid_plural " (Writers)"
+msgstr[0] "(Scrittore)"
+msgstr[1] " (Scrittori)"
+
+#: src/Admin/ComparisonTable/Table.php:582
+msgid "sponsored"
+msgstr "Responsive"
+
+#: includes/functions/class.extended.php:63
+msgid "tinyurl.com"
+msgstr "tinyurl.com"
+
+#: src/Admin/Settings/API.php:284
+msgid "“RequestThrottled” and how to fix it?"
+msgstr "«RequestThrottled» e come risolverlo?"
+
+#: aawp.php:57
+msgid "Plan & Upgrade"
+msgstr "Piano e Aggiorna"
+
+#: aawp.php:58
+msgid "Affiliate Program"
+msgstr "Programma di affiliazione"
+
+#: includes/class.aawp-functions.php:1158
+msgid "Heads up! "
+msgstr "Attenzione! "
+
+#: includes/class.aawp-functions.php:1159
+msgid "Currently, lists cannot be used with AAWP API. Please switch to Amazon API or use product boxes."
+msgstr ""
+"Attualmente, le liste non possono essere utilizzate con l'API AAWP. Si prega di passare all'API Amazon o utilizzare i "
+"box prodotto."
+
+#: includes/functions.php:535
+msgid ""
+"This product presentation was made with <a href=\"%s\" rel=\"nofollow\" target=\"_blank\" title=\"Amazon WordPress "
+"Plugin\">AAWP</a> plugin."
+msgstr ""
+"Questa presentazione del prodotto è stata realizzata con il plugin <a href=\"%s\" rel=\"nofollow\" target=\"_blank\" "
+"title=\"Amazon WordPress Plugin\">AAWP</a>."
+
+#: includes/functions/class.bestseller.php:77
+#: includes/functions/class.new-releases.php:74
+msgid "Display an automated list of the %s from a specific product category."
+msgstr "Visualizza un elenco automatico dei %s da una specifica categoria di prodotti."
+
+#: includes/functions/class.bestseller.php:78
+msgid "best-selling products"
+msgstr "prodotti più venduti"
+
+#: includes/functions/class.box.php:72
+msgid "Box"
+msgstr "Scatola"
+
+#: includes/functions/class.box.php:76
+msgid "Display single %s for one or multiple products."
+msgstr "Visualizza singolo %s per uno o più prodotti."
+
+#: includes/functions/class.box.php:77
+msgid "boxes"
+msgstr "scatole"
+
+#: includes/functions/class.fields.php:80
+msgid "Display %s e.g. title, description or price via shortcode or inside your PHP templates."
+msgstr "Visualizza %s ad esempio titolo, descrizione o prezzo tramite shortcode o all'interno dei tuoi template PHP."
+
+#: includes/functions/class.fields.php:81
+msgid "single product data"
+msgstr "dati di un singolo prodotto"
+
+#: includes/functions/class.link.php:89
+msgid "Easily place automated Amazon product %s."
+msgstr "Posiziona facilmente il prodotto Amazon automatizzato %s."
+
+#: includes/functions/class.link.php:91
+msgid "text links"
+msgstr "collegamenti testuali"
+
+#: includes/functions/class.new-releases.php:75
+msgid "newest products"
+msgstr "prodotti più recenti"
+
+#: includes/hooks.php:628
+msgid "Unexpected Error"
+msgstr "Errore imprevisto"
+
+#: includes/hooks.php:636
+msgid "Migration Complete."
+msgstr "Migrazione completata."
+
+#: includes/hooks.php:646
+msgid "Migration Failed."
+msgstr "Migrazione fallita."
+
+#: includes/scripts.php:37
+msgid "Heads up!"
+msgstr "Attenzione!"
+
+#: includes/scripts.php:38
+msgid "AAWP API has limited features and should only be used if you don't have access to Amazon API. Do you want to continue?"
+msgstr ""
+"L'API AAWP ha funzionalità limitate e dovrebbe essere utilizzata solo se non hai accesso all'API di Amazon. Vuoi "
+"continuare?"
+
+#: includes/scripts.php:39
+msgid "Yes, continue"
+msgstr "Sì, continua"
+
+#: src/ActivityLogs/ListTable.php:340
+msgid "Migration"
+msgstr "Migrazione"
+
+#: src/Admin/AdvancedAds/Ad.php:95
+#: src/Admin/ClassicEditor.php:252
+#: src/Elementor/Widget.php:350
+#: assets/block/dist/index.js:1
+msgid "How would you like to place products?"
+msgstr "Come desideri posizionare i prodotti?"
+
+#: src/Admin/ComparisonTable/Settings.php:68
+msgid "Create a %s to easily compare several products."
+msgstr "Crea un %s per confrontare facilmente diversi prodotti."
+
+#: src/Admin/ComparisonTable/Settings.php:69
+msgid "comparison table"
+msgstr "tabella di confronto"
+
+#: src/Admin/Infoboxes.php:35
+msgid "Plugin Documentation"
+msgstr "Documentazione del plugin"
+
+#: src/Admin/Infoboxes.php:42
+msgid "Starting with AAWP: Main functions and how to use them"
+msgstr "Iniziare con AAWP: Funzioni principali e come utilizzarle"
+
+#: src/Admin/Infoboxes.php:52
+msgid "Shortcodes and adjustment"
+msgstr "Codici brevi e regolazione"
+
+#: src/Admin/Infoboxes.php:57
+msgid "License Upgrades"
+msgstr "Aggiornamenti della licenza"
+
+#: src/Admin/Infoboxes.php:62
+msgid "Creating Credentials for Amazon Product Advertising API"
+msgstr "Creazione delle credenziali per l'API di pubblicità dei prodotti Amazon"
+
+#: src/Admin/Infoboxes.php:72
+msgid "Amazon API “not connected” - Frequent causes"
+msgstr "API di Amazon \"non connessa\" - Cause frequenti"
+
+#: src/Admin/Infoboxes.php:77
+msgid "Star ratings and reviews don't show up"
+msgstr "Le valutazioni a stelle e le recensioni non vengono visualizzate"
+
+#: src/Admin/Infoboxes.php:85
+msgid "View all Articles"
+msgstr "Visualizza tutti gli articoli"
+
+#: src/Admin/Infoboxes.php:90
+msgid "Our Other Products"
+msgstr "I nostri altri prodotti"
+
+#: src/Admin/Infoboxes.php:91
+msgid "Like this plugin? Check out our other WordPress products:"
+msgstr "Ti piace questo plugin? Dai un'occhiata agli altri nostri prodotti WordPress:"
+
+#: src/Admin/Infoboxes.php:96
+msgid "Our link manager plugin to organize and analyze your affiliate links."
+msgstr "Il nostro plugin per la gestione dei link per organizzare e analizzare i tuoi link di affiliazione."
+
+#: src/Admin/Infoboxes.php:104
+msgid "Our premium theme focusing on news and magazine websites."
+msgstr "Il nostro tema premium si concentra su siti web di notizie e riviste."
+
+#: src/Admin/Settings/AAWP_API.php:133
+msgid "Learn More"
+msgstr "Scopri di più"
+
+#: src/Admin/Settings/AAWP_API.php:149
+msgid "Usage Quota"
+msgstr "Quota di utilizzo"
+
+#: src/Admin/Settings/AAWP_API.php:170
+msgid ""
+"If you do not have access to the official Amazon Product Advertising API, you can alternatively use our AAWP API to "
+"retrieve product data."
+msgstr ""
+"Se non hai accesso all'API ufficiale di Amazon Product Advertising, puoi alternativamente utilizzare la nostra API AAWP "
+"per recuperare i dati dei prodotti."
+
+#: src/Admin/Settings/AAWP_API.php:173
+msgid ""
+"Please note that access is limited both in terms of time and functionality. Once you have generated your first "
+"commissions via Amazon, we strongly advise you to switch to the %s to use the full functionality of our plugin."
+msgstr ""
+"Si prega di notare che l'accesso è limitato sia in termini di tempo che di funzionalità. Una volta generate le prime "
+"commissioni tramite Amazon, ti consigliamo vivamente di passare al %s per utilizzare tutte le funzionalità del nostro "
+"plugin."
+
+#: src/Admin/Settings/AAWP_API.php:174
+msgid "official Amazon API"
+msgstr "API ufficiale di Amazon"
+
+#: src/Admin/Settings/AAWP_API.php:240
+#. translators: %s - AAWP API documentation link, %d - months
+msgid ""
+"Activate only if you can't retrieve products from the official Amazon API yet. More information about the AAWP API can "
+"be found %s. This feature is available exclusively to owners of an active license and for free in the first %d months "
+"after purchase."
+msgstr ""
+"Attiva solo se non riesci ancora a recuperare i prodotti dall'API ufficiale di Amazon. Maggiori informazioni sull'API "
+"AAWP possono essere trovate %s. Questa funzione è disponibile esclusivamente per i possessori di una licenza attiva e "
+"gratuitamente nei primi %d mesi dopo l'acquisto."
+
+#: src/Admin/Settings/AAWP_API.php:264
+msgid "API Access Until: "
+msgstr "Accesso API fino a: "
+
+#: src/Admin/Settings/AAWP_API.php:271
+msgid "API Usage Expired. %s"
+msgstr "Utilizzo dell'API scaduto. %s"
+
+#: src/Admin/Settings/AAWP_API.php:272
+msgid "Extend API Access"
+msgstr "Estendi l'accesso API"
+
+#: src/Admin/Settings/AAWP_API.php:278
+msgid "Products Fetched This Month"
+msgstr "Prodotti recuperati questo mese"
+
+#: src/Admin/Settings/AAWP_API.php:280
+msgid "Retrieved %s from a max of %s products this month."
+msgstr "Recuperato %s da un massimo di %s prodotti questo mese."
+
+#: src/Admin/Settings/AAWP_API.php:339
+#: src/Admin/Settings/API.php:444
+#. translators: %s - geotargeting tab link and text.
+msgid "Do you want to promote more than one Amazon Associates Program at the same time? Simply %s."
+msgstr "Vuoi promuovere più di un Programma Affiliazione Amazon contemporaneamente? Semplicemente %s."
+
+#: src/Admin/Settings/API.php:218
+msgid ""
+"Your server is missing some dependencies. Please take a look at the <a href=\"%s\">site health</a> and upgrade your "
+"server."
+msgstr ""
+"Al tuo server mancano alcune dipendenze. Si prega di dare un'occhiata alla <a href=\"%s\">salute del sito</a> e "
+"aggiornare il server."
+
+#: src/Admin/Settings/API.php:288
+msgid "Don't have the Amazon API Keys yet? No problem. %s"
+msgstr "Non hai ancora le chiavi API di Amazon? Nessun problema. %s"
+
+#: src/Admin/Settings/API.php:288
+msgid "Configure AAWP API."
+msgstr "Configura l'API AAWP."
+
+#: src/Admin/Settings/General.php:103
+msgid "Affiliate Links"
+msgstr "Link di affiliazione"
+
+#: src/Admin/Settings/General.php:126
+msgid "Last Update Format"
+msgstr "Formato dell'ultimo aggiornamento"
+
+#: src/Admin/Settings/General.php:135
+msgid "Inline Info"
+msgstr "Informazioni in linea"
+
+#: src/Admin/Settings/General.php:153
+msgid "Cleanup Shortcode Output"
+msgstr "Pulizia dell'output dello shortcode"
+
+#: src/Admin/Settings/General.php:524
+msgid "Affiliate Link"
+msgstr "Link di affiliazione"
+
+#: src/Admin/Settings/General.php:529
+msgid ""
+"As a member of our <a href=\"%s\" target=\"_blank\">affiliate partner program</a>, you will receive a commission for "
+"every new AAWP customer you refer. If you wish, you can enter your affiliate link in the field below. As soon as you "
+"have activated the \"Credits\" function above, your Affiliate ID will automatically be appended to the generated link."
+msgstr ""
+"Come membro del nostro <a href=\"%s\" target=\"_blank\">programma di affiliazione</a>, riceverai una commissione per "
+"ogni nuovo cliente AAWP che segnali. Se lo desideri, puoi inserire il tuo link di affiliazione nel campo sottostante. "
+"Non appena avrai attivato la funzione \"Crediti\" sopra, il tuo ID affiliato verrà automaticamente aggiunto al link "
+"generato."
+
+#: src/Admin/Settings/Geotargeting.php:77
+msgid "Tracking IDs"
+msgstr "ID di tracciamento"
+
+#: src/Admin/Settings/Geotargeting.php:95
+#. translators: %s - Geotargeting documentation link.
+msgid ""
+"The %s function automatically updates your links to the Amazon store of the site visitor. This allows you to earn more "
+"commission."
+msgstr ""
+"La funzione %s aggiorna automaticamente i tuoi link al negozio Amazon del visitatore del sito. Questo ti consente di "
+"guadagnare più commissioni."
+
+#: src/Admin/Settings/Geotargeting.php:96
+msgid "geotargeting"
+msgstr "geotargeting"
+
+#: src/Admin/SiteHealth.php:66
+msgid "Version"
+msgstr "Versione"
+
+#: src/Admin/SiteHealth.php:78
+#: assets/block/dist/index.js:1
+msgid "Lists"
+msgstr "Elenchi"
+
+#: src/Admin/SiteHealth.php:88
+msgid "PHP \"mbstring\" extension"
+msgstr "Estensione \"mbstring\" di PHP"
+
+#: src/Admin/SiteHealth.php:93
+msgid "PHP \"allow_url_fopen\" setting"
+msgstr "Impostazione \"allow_url_fopen\" di PHP"
+
+#: src/Admin/SiteHealth.php:114
+msgid "AAWP License"
+msgstr "Licenza AAWP"
+
+#: src/Admin/SiteHealth.php:119
+msgid "AAWP - allow_url_fopen() check"
+msgstr "AAWP - controllo allow_url_fopen()"
+
+#: src/Admin/SiteHealth.php:124
+msgid "AAWP - mbstring check"
+msgstr "AAWP - controllo mbstring"
+
+#: src/Admin/SiteHealth.php:129
+msgid "AAWP - cURL check"
+msgstr "AAWP - controllo cURL"
+
+#: src/Admin/SiteHealth.php:134
+msgid "AAWP - Open SSL check"
+msgstr "AAWP - Controllo Open SSL"
+
+#: src/Admin/SiteHealth.php:152
+#. translators: %s license status
+msgid "Your AAWP license is %s"
+msgstr "La tua licenza AAWP è %s"
+
+#: src/Admin/SiteHealth.php:157
+msgid "Security"
+msgstr "Sicurezza"
+
+#: src/Admin/SiteHealth.php:162
+msgid "You have access to updates and support."
+msgstr "Hai accesso agli aggiornamenti e al supporto."
+
+#: src/Admin/SiteHealth.php:172
+msgid "❌ A valid AAWP license is required."
+msgstr "❌ È necessaria una licenza AAWP valida."
+
+#: src/Admin/SiteHealth.php:177
+msgid "Enter a valid AAWP License."
+msgstr "Inserisci una licenza AAWP valida."
+
+#: src/Admin/SiteHealth.php:194
+#. translators: %s allow_url_fopen() status
+msgid "PHP Extension allow_url_fopen() is %s"
+msgstr "L'estensione PHP allow_url_fopen() è %s"
+
+#: src/Admin/SiteHealth.php:204
+msgid "allow_url_fopen() is required for certain AAWP features to work."
+msgstr "allow_url_fopen() è necessario affinché alcune funzionalità di AAWP funzionino."
+
+#: src/Admin/SiteHealth.php:214
+msgid "❌ PHP Extension allow_url_fopen() is not enabled. It is required for certain features of AAWP Plugin."
+msgstr "❌ L'estensione PHP allow_url_fopen() non è abilitata. È necessaria per alcune funzionalità del plugin AAWP."
+
+#: src/Admin/SiteHealth.php:230
+#. translators: %s mbstring() status
+msgid "PHP Extension mbstring is %s"
+msgstr "L'estensione PHP mbstring è %s"
+
+#: src/Admin/SiteHealth.php:240
+msgid "mbstring PHP Extension is required for certain AAWP features to work."
+msgstr "L'estensione PHP mbstring è necessaria affinché alcune funzionalità di AAWP funzionino."
+
+#: src/Admin/SiteHealth.php:250
+msgid "❌ PHP Extension mbstring is not enabled. It is required for certain features of AAWP Plugin."
+msgstr "❌ L'estensione PHP mbstring non è abilitata. È necessaria per alcune funzionalità del plugin AAWP."
+
+#: src/Admin/SiteHealth.php:266
+#. translators: %s curl status
+msgid "PHP Extension curl %s"
+msgstr "Estensione PHP curl %s"
+
+#: src/Admin/SiteHealth.php:267
+msgid "has issues."
+msgstr "ha problemi."
+
+#: src/Admin/SiteHealth.php:276
+msgid "cURL PHP Extension should be greater than v7.64.0 for certain AAWP features to work."
+msgstr "L'estensione PHP cURL dovrebbe essere superiore alla versione 7.64.0 affinché alcune funzionalità di AAWP funzionino."
+
+#: src/Admin/SiteHealth.php:296
+#. translators: %s Open SSL status
+msgid "PHP Extension Open SSL %s"
+msgstr "Estensione PHP Open SSL %s"
+
+#: src/Admin/SiteHealth.php:306
+msgid "Open SSL PHP Extension should be enabled for certain AAWP features to work."
+msgstr "L'estensione PHP Open SSL deve essere abilitata affinché alcune funzionalità di AAWP funzionino."
+
+#: src/Admin/Tools.php:76
+msgid "Migrations"
+msgstr "Migrazioni"
+
+#: src/Admin/Tools.php:91
+msgid "System Info"
+msgstr "Informazioni di sistema"
+
+#: src/Admin/Tools.php:232
+msgid "Database Tables Created."
+msgstr "Tabelle del database create."
+
+#: src/Admin/Tools.php:235
+msgid "All products and lists are removed from the database."
+msgstr "Tutti i prodotti e le liste sono stati rimossi dal database."
+
+#: src/Admin/Tools.php:238
+msgid "Site Stripe Migration is processing in the background. This might take some minutes."
+msgstr "La migrazione di Site Stripe è in corso in background. Questo potrebbe richiedere alcuni minuti."
+
+#: src/Admin/Tools.php:244
+msgid "Changes saved."
+msgstr "Modifiche salvate."
+
+#: src/Admin/Tools/General.php:20
+msgid "Renew Product Cache"
+msgstr "Aggiorna la cache del prodotto"
+
+#: src/Admin/Tools/General.php:21
+msgid "Renew all products and the lists. Renewal happens in the background."
+msgstr "Rinnova tutti i prodotti e le liste. Il rinnovo avviene in background."
+
+#: src/Admin/Tools/General.php:27
+msgid "Complete Cleanup"
+msgstr "Pulizia Completa"
+
+#: src/Admin/Tools/General.php:28
+msgid "Ensure a clean slate by removing all plugin data during uninstallation."
+msgstr "Assicurati di avere una situazione pulita rimuovendo tutti i dati dei plugin durante la disinstallazione."
+
+#: src/Admin/Tools/General.php:29
+msgid "Uninstall AAWP"
+msgstr "Disinstalla AAWP"
+
+#: src/Admin/Tools/General.php:31
+msgid "Check if you want to remove all plugin data when uninstalling the plugin."
+msgstr "Verifica se desideri rimuovere tutti i dati del plugin quando disinstalli il plugin."
+
+#: src/Admin/Tools/General.php:35
+msgid "Reset to Default"
+msgstr "Ripristina impostazioni predefinite"
+
+#: src/Admin/Tools/General.php:36
+msgid "Restore plugin settings to their default values."
+msgstr "Ripristina le impostazioni del plugin ai valori predefiniti."
+
+#: src/Admin/Tools/General.php:38
+msgid "Reset"
+msgstr "Reimposta"
+
+#: src/Admin/Tools/General.php:42
+msgid "Database Repair Tool"
+msgstr "Strumento di Riparazione del Database"
+
+#: src/Admin/Tools/General.php:43
+msgid "Create the database tables required by the plugin."
+msgstr "Crea le tabelle del database richieste dal plugin."
+
+#: src/Admin/Tools/General.php:45
+msgid "Create"
+msgstr "Crea"
+
+#: src/Admin/Tools/General.php:49
+msgid "Remove Products And Lists"
+msgstr "Rimuovi prodotti e liste"
+
+#: src/Admin/Tools/General.php:50
+msgid "Remove all products and lists from the database tables of the plugin."
+msgstr "Rimuovi tutti i prodotti e le liste dalle tabelle del database del plugin."
+
+#: src/Admin/Tools/General.php:52
+msgid "Remove"
+msgstr "Rimuovi"
+
+#: src/Admin/Tools/General.php:66
+msgid "Cronjobs"
+msgstr "Cronjob"
+
+#: src/Admin/Tools/General.php:69
+#. translators: %s: Action Scheduler
+msgid ""
+"AAWP uses %s to renew products & ratings in the background. In case you want to run cron jobs manually, use the "
+"following links:<br/><br/>"
+msgstr ""
+"AAWP utilizza %s per rinnovare i prodotti e le valutazioni in background. Nel caso in cui desideri eseguire i cron job "
+"manualmente, utilizza i seguenti link:<br/><br/>"
+
+#: src/Admin/Tools/General.php:72
+msgid "Renewing products and lists<br/>"
+msgstr "Rinnovare prodotti e liste<br/>"
+
+#: src/Admin/Tools/General.php:73
+msgid "Renewing product ratings<br/>"
+msgstr "Rinnovo delle valutazioni dei prodotti<br/>"
+
+#: src/Admin/Tools/General.php:74
+msgid "Deactivate Action Scheduler"
+msgstr "Disattiva il pianificatore di azioni"
+
+#: src/Admin/Tools/General.php:76
+msgid "Check if you don't want to use the Action Scheduler for cache updates."
+msgstr "Verifica se non vuoi utilizzare l'Action Scheduler per gli aggiornamenti della cache."
+
+#: src/Admin/Tools/General.php:149
+msgid "Are you sure? This action is irreversible!"
+msgstr "Sei sicuro? Questa azione è irreversibile!"
+
+#: src/Admin/Tools/General.php:155
+msgid "Save"
+msgstr "Salva"
+
+#: src/Admin/Tools/Migrations.php:20
+msgid "Site Stripe Migration"
+msgstr "Migrazione della barra del sito"
+
+#: src/Admin/Tools/Migrations.php:21
+msgid "This tool migrate all site stripe links (Image, Text + Image) to AAWP equivalent shortcodes."
+msgstr "Questo strumento migra tutti i link stripe del sito (Immagine, Testo + Immagine) ai codici brevi equivalenti di AAWP."
+
+#: src/Admin/Tools/Migrations.php:23
+msgid "Migrate"
+msgstr "Migrare"
+
+#: src/Admin/Tools/Migrations.php:61
+msgid "Migration Initiated. Getting posts ready..."
+msgstr "Migrazione avviata. Preparazione dei post in corso..."
+
+#: src/Admin/Tools/Migrations.php:125
+#. translators: %s - ASIN
+msgid "Migrating ASIN <code>%s</code>"
+msgstr "Migrazione ASIN <code>%s</code>"
+
+#: src/Admin/Tools/Migrations.php:172
+#. translators: %s - ASIN
+msgid "Found ASIN <code>%s</code>"
+msgstr "Trovato ASIN <code>%s</code>"
+
+#: src/Admin/Welcome.php:226
+msgid "View Popular Questions"
+msgstr "Visualizza le domande popolari"
+
+#: src/API/Notifications.php:397
+#: src/API/Notifications.php:489
+msgid "Check Amazon API Access"
+msgstr "Controlla l'accesso all'API di Amazon"
+
+#: src/API/Notifications.php:477
+msgid "Attention: Your access to the AAWP API has expired."
+msgstr "Attenzione: Il tuo accesso all'API AAWP è scaduto."
+
+#: src/API/Notifications.php:479
+msgid ""
+"The AAWP API is a service that we developed independently of the plugin to enable new affiliates without access to the "
+"official Amazon API to retrieve product data and use our plugin.\r\n"
+"\t\t\t\t\t\t\t\t\t\t\t\tThe providing of this service costs a certain amount every month and therefore cannot be "
+"offered for free.<br/><br/>\r\n"
+"\t\t\t\t\t\t\t\t\t\t\t\tWith the purchase of your AAWP license, you have received three-month access to our AAWP API. "
+"Unfortunately, this period has now expired.<br/><br/>\r\n"
+"\t\t\t\t\t\t\t\t\t\t\t\tIf you have already earned commissions via the Amazon Associates in the last 3 months, you "
+"should already be able to use the official Amazon API. Please go to the plugin settings (tab \"Amazon API\") and check "
+"if you can switch to the Amazon API.\r\n"
+"\t\t\t\t\t\t\t\t\t\t\t\tOtherwise, <a href=\""
+msgstr ""
+"L'API AAWP è un servizio che abbiamo sviluppato indipendentemente dal plugin per consentire ai nuovi affiliati senza "
+"accesso all'API ufficiale di Amazon di recuperare i dati dei prodotti e utilizzare il nostro plugin.\r\n"
+"\t\t\t\t\t\t\t\t\t\t\t\tLa fornitura di questo servizio comporta un certo costo ogni mese e pertanto non può essere "
+"offerto gratuitamente.<br/><br/>\r\n"
+"\t\t\t\t\t\t\t\t\t\t\t\tCon l'acquisto della tua licenza AAWP, hai ricevuto un accesso di tre mesi alla nostra API "
+"AAWP. Purtroppo, questo periodo è ora scaduto.<br/><br/>\r\n"
+"\t\t\t\t\t\t\t\t\t\t\t\tSe hai già guadagnato commissioni tramite Amazon Associates negli ultimi 3 mesi, dovresti già "
+"essere in grado di utilizzare l'API ufficiale di Amazon. Ti preghiamo di andare nelle impostazioni del plugin (scheda "
+"\"Amazon API\") e verificare se puoi passare all'API di Amazon.\r\n"
+"\t\t\t\t\t\t\t\t\t\t\t\tAltrimenti, <a href=\""
+
+#: src/API/Notifications.php:539
+msgid ""
+"We hope you are enjoying using our software. As part of our commitment to continuously improve our product, we would "
+"like to invite you to opt in to share telemetry data with us. This data will help us better understand how our software "
+"is being used and identify areas for improvement. %1$s Please note that all data collected is anonymous and will not "
+"include any personal information. More details can be found %2$s"
+msgstr ""
+"Speriamo che stiate apprezzando l'uso del nostro software. Come parte del nostro impegno a migliorare continuamente il "
+"nostro prodotto, vorremmo invitarvi a scegliere di condividere con noi i dati di telemetria. Questi dati ci aiuteranno "
+"a comprendere meglio come viene utilizzato il nostro software e a identificare le aree di miglioramento. %1$s Si prega "
+"di notare che tutti i dati raccolti sono anonimi e non includeranno alcuna informazione personale. Maggiori dettagli "
+"possono essere trovati %2$s"
+
+#: src/BackgroundTasks.php:125
+#. translators: %d - Post ID
+msgid "Migration completed for Post # %d"
+msgstr "Migrazione completata per il post n. %d"
+
+#: src/BackgroundTasks.php:158
+#. translators: %s - Widget name
+msgid "Migration completed for Widget - %s"
+msgstr "Migrazione completata per Widget - %s"
+
+#: src/ClickTracking/Export.php:32
+msgid "No clicks data to export."
+msgstr "Nessun dato di clic da esportare."
+
+#: src/ClickTracking/Export.php:38
+msgid "Export Clicks Statistics"
+msgstr "Esporta statistiche dei clic"
+
+#: src/ClickTracking/Export.php:39
+msgid ""
+"Select the data you would like to include in the CSV Export. You can also define tracking ID and date filters to "
+"further personalize the list of data you want to retrieve."
+msgstr ""
+"Seleziona i dati che desideri includere nell'esportazione CSV. Puoi anche definire l'ID di tracciamento e i filtri di "
+"data per personalizzare ulteriormente l'elenco dei dati che desideri recuperare."
+
+#: src/ClickTracking/Export.php:55
+msgid "Data"
+msgstr "Dati"
+
+#: src/ClickTracking/Export.php:63
+msgid "Date Range"
+msgstr "Intervallo di date"
+
+#: src/ClickTracking/Export.php:64
+msgid "Leave date fields empty to export all dates."
+msgstr "Lascia i campi delle date vuoti per esportare tutte le date."
+
+#: src/ClickTracking/Export.php:78
+msgid "Download Export File"
+msgstr "Scarica il file di esportazione"
+
+#: src/ClickTracking/Export.php:118
+#: src/ClickTracking/Export.php:168
+msgid "Is Widget?"
+msgstr "È Widget?"
+
+#: src/ClickTracking/Frontend.php:258
+msgid "Invalid tracking ID during the click."
+msgstr "ID di tracciamento non valido durante il clic."
+
+#: src/ClickTracking/Init.php:107
+msgid "Export"
+msgstr "Esporta"
+
+#: src/Elementor/Widget.php:144
+msgid "Enter ASIN"
+msgstr "Inserisci ASIN"
+
+#: src/Elementor/Widget.php:162
+msgid "Or,"
+msgstr "Oppure,"
+
+#: src/Elementor/Widget.php:165
+msgid "Search For Product(s)"
+msgstr "Cerca prodotto/i"
+
+#: src/ProductSchema.php:42
+msgid "Product Schema"
+msgstr "Schema del prodotto"
+
+#: src/ProductSchema.php:62
+msgid "Enable Product Schema Markup"
+msgstr "Abilita il markup dello schema del prodotto"
+
+#: src/ProductSchema.php:65
+msgid "Automatically generate and include structured data (schema markup) for products."
+msgstr "Genera automaticamente e includi dati strutturati (schema markup) per i prodotti."
+
+#: block.json
+msgctxt "block title"
+msgid "AAWP"
+msgstr "AAWP"
+
+#: src/Admin/ComparisonTable/Table.php:54
+msgctxt "Post Type Singular Name"
+msgid "Table"
+msgstr "Tabella"
+
+#: src/Admin/ComparisonTable/Table.php:53
+msgctxt "Post Type General Name"
+msgid "Tables"
+msgstr "Tabelle"
+
+#: block.json
+msgctxt "block description"
+msgid "The best WordPress plugin for Amazon Affiliates."
+msgstr "Il miglior plugin per WordPress per gli Affiliati Amazon."
